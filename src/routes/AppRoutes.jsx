@@ -11,14 +11,13 @@ import Login from "../features/auth/pages/Login";
 import ForgotPassword from "../features/auth/pages/ForgotPassword";
 import ResetPassword from "../features/auth/pages/ResetPassword";
 
-// Dashboard
-import Dashboard from "../features/dashboard/Dashboard";
-
 // Route Guards
 import ProtectedRoute from "../../src/routes/ProtectedRoute";
 import PublicRoute from "../../src/routes/PublicRoute";
 import Notfound from "../Notfound";
 import Unauthorized from "../Unauthorized";
+import AdminRoutes from "./AdminRoutes";
+import TeacherRouts from "./TeacherRouts";
 
 // Role-based dashboard URLs
 export const roleRoutes = {
@@ -29,22 +28,6 @@ export const roleRoutes = {
   PARENT: "/parent/dashboard",
   ACCOUNTANT: "/accountant/dashboard",
 };
-
-// Redirect based on logged-in user role
-function DashboardRedirect() {
-  const user = JSON.parse(
-    localStorage.getItem("user") || "null"
-  );
-
-  const destination = user && roleRoutes[user.role];
-
-  return (
-    <Navigate
-      to={destination || "/unauthorized"}
-      replace
-    />
-  );
-}
 
 export default function AppRoutes() {
   return (
@@ -67,44 +50,27 @@ export default function AppRoutes() {
           />
         </Route>
 
-        {/* ================= ROOT ROUTE ================= */}
-
-        <Route
-          path="/"
-          element={<Navigate to="/dashboard" replace />}
-        />
-
-        {/* ================= AUTHENTICATED ROUTES ================= */}
-
-        {/* Common Dashboard Redirect */}
-        <Route element={<ProtectedRoute />}>
-          <Route
-            path="/dashboard"
-            element={<DashboardRedirect />}
-          />
-        </Route>
-
         {/* ================= ADMIN ================= */}
 
         <Route
           element={<ProtectedRoute allowedRoles={["ADMIN"]} />}
         >
           <Route
-            path="/admin/dashboard"
-            element={<Dashboard />}
+            path="/admin/*"
+            element={<AdminRoutes />}
           />
         </Route>
 
         {/* ================= PRINCIPAL ================= */}
 
-        <Route
+        {/* <Route
           element={<ProtectedRoute allowedRoles={["PRINCIPAL"]} />}
         >
           <Route
             path="/principal/dashboard"
             element={<Dashboard />}
           />
-        </Route>
+        </Route> */}
 
         {/* ================= TEACHER ================= */}
 
@@ -112,13 +78,13 @@ export default function AppRoutes() {
           element={<ProtectedRoute allowedRoles={["TEACHER"]} />}
         >
           <Route
-            path="/teacher/dashboard"
-            element={<Dashboard />}
+            path="/teacher/*"
+            element={<TeacherRouts />}
           />
         </Route>
 
         {/* ================= STUDENT ================= */}
-
+        {/* 
         <Route
           element={<ProtectedRoute allowedRoles={["STUDENT"]} />}
         >
@@ -126,29 +92,29 @@ export default function AppRoutes() {
             path="/student/dashboard"
             element={<Dashboard />}
           />
-        </Route>
+        </Route> */}
 
         {/* ================= PARENT ================= */}
 
-        <Route
+        {/* <Route
           element={<ProtectedRoute allowedRoles={["PARENT"]} />}
         >
           <Route
             path="/parent/dashboard"
             element={<Dashboard />}
           />
-        </Route>
+        </Route> */}
 
         {/* ================= ACCOUNTANT ================= */}
 
-        <Route
+        {/* <Route
           element={<ProtectedRoute allowedRoles={["ACCOUNTANT"]} />}
         >
           <Route
             path="/accountant/dashboard"
             element={<Dashboard />}
           />
-        </Route>
+        </Route> */}
 
         {/* ================= ERROR ROUTES ================= */}
 

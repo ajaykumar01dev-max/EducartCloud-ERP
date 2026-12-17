@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { motion, useReducedMotion } from "framer-motion";
+import { roleRoutes } from "../../../routes/AppRoutes";
 import {
   ArrowRight,
   BookOpen,
@@ -60,13 +61,44 @@ export default function Login() {
     try {
       setLoading(true);
 
-      // TODO: Connect your authentication API here.
-      // const response = await loginUser(formData);
+      // Fetch users from JSON Server
+      const response = await fetch("http://localhost:5000/users");
 
-      // On successful authentication:
-      // localStorage.setItem("token", response.token);
-      // localStorage.setItem("user", JSON.stringify(response.user));
-      // navigate(roleRoutes[response.user.role]);
+      if (!response.ok) {
+        throw new Error("Unable to connect to the server.");
+      }
+
+      const users = await response.json();
+
+      // Find user using email and password
+      const user = users.find(
+        (item) =>
+          item.email.toLowerCase() === formData.email.trim().toLowerCase() &&
+          item.password === formData.password
+      );
+
+      // Validate credentials
+      if (!user) {
+        throw new Error("Invalid email or password.");
+      }
+
+      // Check user status
+      if (user.status !== "ACTIVE") {
+        throw new Error("Your account is inactive. Please contact the administrator.");
+      }
+
+      // Store authenticated user
+      const { password, ...userData } = user;
+
+      localStorage.setItem("token", "dummy-token"); // Simulating a token for demonstration
+      localStorage.setItem("user", JSON.stringify(userData));
+
+      console.log("Login successful:", userData);
+
+      navigate(roleRoutes[userData.role]);
+      console.log("Redirecting to:", userData.role);
+
+
 
     } catch (err) {
       setError(err.message || "Login failed. Please try again.");
@@ -330,7 +362,7 @@ export default function Login() {
                 whileTap={reduceMotion ? undefined : { scale: 0.99 }}
                 disabled={loading}
                 type="submit"
-                className="group flex h-12 w-full items-center justify-center gap-2 rounded-xl bg-blue-600 text-sm font-semibold text-white shadow-lg shadow-blue-600/15 transition-colors hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-60"
+                className="group flex h-12 w-full items-center justify-center cursor-pointer gap-2 rounded-xl bg-blue-600 text-sm font-semibold text-white shadow-lg shadow-blue-600/15 transition-colors hover:bg-blue-700 disabled:cursor-not-allowed disabled:opacity-60"
               >
                 {loading ? "Signing in..." : "Sign in"}
 
