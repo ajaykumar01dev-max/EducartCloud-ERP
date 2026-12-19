@@ -4,27 +4,33 @@
       "id": "school_001",
       "name": "Educart Public School",
       "code": "EPS001",
-      "email": "info@educartschool.example",
+      "email": "admin@educartschool.example",
       "phone": "+91-9876500000",
       "address": {
-        "line1": "21 Knowledge Park",
+        "line1": "12 Knowledge Park",
         "city": "New Delhi",
         "state": "Delhi",
         "postalCode": "110001",
         "country": "India"
       },
-      "website": "https://example.edu",
-      "logo": "/images/school-logo.png",
       "status": "ACTIVE",
-      "createdAt": "2026-04-01T09:00:00.000Z",
-      "updatedAt": "2026-12-01T09:00:00.000Z"
+      "createdAt": "2022-04-01T09:00:00.000Z"
     }
   ],
   "academicSessions": [
     {
+      "id": "session_2025_26",
+      "schoolId": "school_001",
+      "name": "2025-26",
+      "startDate": "2025-04-01",
+      "endDate": "2026-03-31",
+      "isCurrent": false,
+      "status": "COMPLETED"
+    },
+    {
       "id": "session_2026_27",
       "schoolId": "school_001",
-      "name": "2026-2027",
+      "name": "2026-27",
       "startDate": "2026-04-01",
       "endDate": "2027-03-31",
       "isCurrent": true,
@@ -33,1464 +39,225 @@
   ],
   "users": [
     {
-      "id": "user_admin",
+      "id": "user_admin_01",
       "schoolId": "school_001",
-      "name": "School Admin",
+      "name": "Admin Demo",
       "email": "admin@educartcloud.com",
-      "password": "admin123",
+      "phone": "+91-9000000000",
       "role": "ADMIN",
+      "password": "Demo@123",
       "status": "ACTIVE",
-      "phone": null,
-      "profileId": null,
       "avatar": null,
+      "lastLoginAt": null,
       "createdAt": "2026-04-01T09:00:00.000Z"
     },
     {
-      "id": "user_principal",
+      "id": "user_principal_01",
       "schoolId": "school_001",
       "name": "Anita Sharma",
       "email": "principal@educartcloud.com",
-      "password": "123456",
+      "phone": "+91-9000000000",
       "role": "PRINCIPAL",
+      "password": "Demo@123",
       "status": "ACTIVE",
-      "phone": null,
-      "profileId": null,
       "avatar": null,
-      "createdAt": "2026-04-01T09:00:00.000Z"
-    },
-    {
-      "id": "user_teacher_demo",
-      "schoolId": "school_001",
-      "name": "Rahul Verma",
-      "email": "teacher@educartcloud.com",
-      "password": "123456",
-      "role": "TEACHER",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": null,
-      "avatar": null,
-      "createdAt": "2026-04-01T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_01",
-      "schoolId": "school_001",
-      "name": "Aarav Mehta",
-      "email": "student@educartcloud.com",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": null,
-      "avatar": null,
-      "createdAt": "2026-04-01T09:00:00.000Z"
-    },
-    {
-      "id": "user_parent_01",
-      "schoolId": "school_001",
-      "name": "Rakesh Mehta",
-      "email": "parent@educartcloud.com",
-      "password": "123456",
-      "role": "PARENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": null,
-      "avatar": null,
+      "lastLoginAt": null,
       "createdAt": "2026-04-01T09:00:00.000Z"
     },
     {
       "id": "user_teacher_01",
       "schoolId": "school_001",
       "name": "Rahul Verma",
-      "email": "rahul.verma@educartschool.example",
-      "password": "123456",
+      "email": "teacher@educartcloud.com",
+      "phone": "+91-9000000000",
       "role": "TEACHER",
+      "password": "Demo@123",
       "status": "ACTIVE",
-      "phone": "9876511001",
-      "profileId": "teacher_01",
       "avatar": null,
-      "createdAt": "2026-04-02T09:00:00.000Z"
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
     },
     {
       "id": "user_teacher_02",
       "schoolId": "school_001",
       "name": "Priya Kapoor",
-      "email": "priya.kapoor@educartschool.example",
-      "password": "123456",
+      "email": "priya.kapoor@educartcloud.com",
+      "phone": "+91-9000000000",
       "role": "TEACHER",
+      "password": "Demo@123",
       "status": "ACTIVE",
-      "phone": "9876511002",
-      "profileId": "teacher_02",
       "avatar": null,
-      "createdAt": "2026-04-02T09:00:00.000Z"
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
     },
     {
       "id": "user_teacher_03",
       "schoolId": "school_001",
       "name": "Aman Khan",
-      "email": "aman.khan@educartschool.example",
-      "password": "123456",
+      "email": "aman.khan@educartcloud.com",
+      "phone": "+91-9000000000",
       "role": "TEACHER",
+      "password": "Demo@123",
       "status": "ACTIVE",
-      "phone": "9876511003",
-      "profileId": "teacher_03",
       "avatar": null,
-      "createdAt": "2026-04-02T09:00:00.000Z"
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
     },
     {
       "id": "user_teacher_04",
       "schoolId": "school_001",
       "name": "Sneha Iyer",
-      "email": "sneha.iyer@educartschool.example",
-      "password": "123456",
+      "email": "sneha.iyer@educartcloud.com",
+      "phone": "+91-9000000000",
       "role": "TEACHER",
+      "password": "Demo@123",
       "status": "ACTIVE",
-      "phone": "9876511004",
-      "profileId": "teacher_04",
       "avatar": null,
-      "createdAt": "2026-04-02T09:00:00.000Z"
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
     },
     {
       "id": "user_teacher_05",
       "schoolId": "school_001",
       "name": "Karan Malhotra",
-      "email": "karan.malhotra@educartschool.example",
-      "password": "123456",
+      "email": "karan.malhotra@educartcloud.com",
+      "phone": "+91-9000000000",
       "role": "TEACHER",
+      "password": "Demo@123",
       "status": "ACTIVE",
-      "phone": "9876511005",
-      "profileId": "teacher_05",
       "avatar": null,
-      "createdAt": "2026-04-02T09:00:00.000Z"
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
     },
     {
       "id": "user_teacher_06",
       "schoolId": "school_001",
       "name": "Divya Nair",
-      "email": "divya.nair@educartschool.example",
-      "password": "123456",
+      "email": "divya.nair@educartcloud.com",
+      "phone": "+91-9000000000",
       "role": "TEACHER",
+      "password": "Demo@123",
       "status": "ACTIVE",
-      "phone": "9876511006",
-      "profileId": "teacher_06",
       "avatar": null,
-      "createdAt": "2026-04-02T09:00:00.000Z"
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
     },
     {
-      "id": "user_teacher_07",
+      "id": "user_staff_01",
       "schoolId": "school_001",
-      "name": "Mohit Saini",
-      "email": "mohit.saini@educartschool.example",
-      "password": "123456",
-      "role": "TEACHER",
-      "status": "ACTIVE",
-      "phone": "9876511007",
-      "profileId": "teacher_07",
-      "avatar": null,
-      "createdAt": "2026-04-02T09:00:00.000Z"
-    },
-    {
-      "id": "user_teacher_08",
-      "schoolId": "school_001",
-      "name": "Nisha Roy",
-      "email": "nisha.roy@educartschool.example",
-      "password": "123456",
-      "role": "TEACHER",
-      "status": "ACTIVE",
-      "phone": "9876511008",
-      "profileId": "teacher_08",
-      "avatar": null,
-      "createdAt": "2026-04-02T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_001",
-      "schoolId": "school_001",
-      "name": "Aarav Mehta",
-      "email": "aarav.mehta1@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_001",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_002",
-      "schoolId": "school_001",
-      "name": "Aanya Sharma",
-      "email": "aanya.sharma2@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_002",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_003",
-      "schoolId": "school_001",
-      "name": "Vivaan Gupta",
-      "email": "vivaan.gupta3@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_003",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_004",
-      "schoolId": "school_001",
-      "name": "Diya Singh",
-      "email": "diya.singh4@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_004",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_005",
-      "schoolId": "school_001",
-      "name": "Aditya Kumar",
-      "email": "aditya.kumar5@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_005",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_006",
-      "schoolId": "school_001",
-      "name": "Anaya Patel",
-      "email": "anaya.patel6@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_006",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_007",
-      "schoolId": "school_001",
-      "name": "Arjun Rao",
-      "email": "arjun.rao7@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_007",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_008",
-      "schoolId": "school_001",
-      "name": "Ishita Das",
-      "email": "ishita.das8@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_008",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_009",
-      "schoolId": "school_001",
-      "name": "Reyansh Joshi",
-      "email": "reyansh.joshi9@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_009",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_010",
-      "schoolId": "school_001",
-      "name": "Myra Nair",
-      "email": "myra.nair10@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_010",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_011",
-      "schoolId": "school_001",
-      "name": "Kabir Mehta",
-      "email": "kabir.mehta11@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_011",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_012",
-      "schoolId": "school_001",
-      "name": "Sara Sharma",
-      "email": "sara.sharma12@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_012",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_013",
-      "schoolId": "school_001",
-      "name": "Krishna Gupta",
-      "email": "krishna.gupta13@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_013",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_014",
-      "schoolId": "school_001",
-      "name": "Kiara Singh",
-      "email": "kiara.singh14@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_014",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_015",
-      "schoolId": "school_001",
-      "name": "Rohan Kumar",
-      "email": "rohan.kumar15@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_015",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_016",
-      "schoolId": "school_001",
-      "name": "Meera Patel",
-      "email": "meera.patel16@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_016",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_017",
-      "schoolId": "school_001",
-      "name": "Dev Rao",
-      "email": "dev.rao17@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_017",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_018",
-      "schoolId": "school_001",
-      "name": "Saanvi Das",
-      "email": "saanvi.das18@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_018",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_019",
-      "schoolId": "school_001",
-      "name": "Ishaan Joshi",
-      "email": "ishaan.joshi19@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_019",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_020",
-      "schoolId": "school_001",
-      "name": "Tara Nair",
-      "email": "tara.nair20@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_020",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_021",
-      "schoolId": "school_001",
-      "name": "Yash Mehta",
-      "email": "yash.mehta21@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_021",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_022",
-      "schoolId": "school_001",
-      "name": "Avni Sharma",
-      "email": "avni.sharma22@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_022",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_023",
-      "schoolId": "school_001",
-      "name": "Dhruv Gupta",
-      "email": "dhruv.gupta23@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_023",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_024",
-      "schoolId": "school_001",
-      "name": "Pari Singh",
-      "email": "pari.singh24@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_024",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_025",
-      "schoolId": "school_001",
-      "name": "Manav Kumar",
-      "email": "manav.kumar25@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_025",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_026",
-      "schoolId": "school_001",
-      "name": "Riya Patel",
-      "email": "riya.patel26@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_026",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_027",
-      "schoolId": "school_001",
-      "name": "Aadi Rao",
-      "email": "aadi.rao27@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_027",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_028",
-      "schoolId": "school_001",
-      "name": "Navya Das",
-      "email": "navya.das28@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_028",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_029",
-      "schoolId": "school_001",
-      "name": "Shaurya Joshi",
-      "email": "shaurya.joshi29@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_029",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    },
-    {
-      "id": "user_student_030",
-      "schoolId": "school_001",
-      "name": "Ira Nair",
-      "email": "ira.nair30@student.educartschool.example",
-      "password": "123456",
-      "role": "STUDENT",
-      "status": "ACTIVE",
-      "phone": null,
-      "profileId": "student_030",
-      "avatar": null,
-      "createdAt": "2026-04-05T09:00:00.000Z"
-    }
-  ],
-  "students": [
-    {
-      "id": "student_002",
-      "schoolId": "school_001",
-      "userId": "user_student_002",
-      "admissionNumber": "EPS/2026/0002",
-      "rollNumber": 2,
-      "firstName": "Aanya",
-      "lastName": "Sharma",
-      "name": "Aanya Sharma",
-      "dateOfBirth": "2016-03-03",
-      "gender": "FEMALE",
-      "bloodGroup": "O+",
-      "email": "aanya.sharma2@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_001",
-      "address": "22, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_01",
-      "sectionId": "class_01_section_b"
-    },
-    {
-      "id": "student_003",
-      "schoolId": "school_001",
-      "userId": "user_student_003",
-      "admissionNumber": "EPS/2026/0003",
-      "rollNumber": 3,
-      "firstName": "Vivaan",
-      "lastName": "Gupta",
-      "name": "Vivaan Gupta",
-      "dateOfBirth": "2017-04-04",
-      "gender": "MALE",
-      "bloodGroup": "AB+",
-      "email": "vivaan.gupta3@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_001",
-      "address": "23, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a"
-    },
-    {
-      "id": "student_004",
-      "schoolId": "school_001",
-      "userId": "user_student_004",
-      "admissionNumber": "EPS/2026/0004",
-      "rollNumber": 4,
-      "firstName": "Diya",
-      "lastName": "Singh",
-      "name": "Diya Singh",
-      "dateOfBirth": "2014-05-05",
-      "gender": "FEMALE",
-      "bloodGroup": "A+",
-      "email": "diya.singh4@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_002",
-      "address": "24, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_01",
-      "sectionId": "class_01_section_b"
-    },
-    {
-      "id": "student_005",
-      "schoolId": "school_001",
-      "userId": "user_student_005",
-      "admissionNumber": "EPS/2026/0005",
-      "rollNumber": 5,
-      "firstName": "Aditya",
-      "lastName": "Kumar",
-      "name": "Aditya Kumar",
-      "dateOfBirth": "2015-06-06",
-      "gender": "MALE",
-      "bloodGroup": "B+",
-      "email": "aditya.kumar5@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_002",
-      "address": "25, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a"
-    },
-    {
-      "id": "student_006",
-      "schoolId": "school_001",
-      "userId": "user_student_006",
-      "admissionNumber": "EPS/2026/0006",
-      "rollNumber": 6,
-      "firstName": "Anaya",
-      "lastName": "Patel",
-      "name": "Anaya Patel",
-      "dateOfBirth": "2016-07-07",
-      "gender": "FEMALE",
-      "bloodGroup": "O+",
-      "email": "anaya.patel6@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_002",
-      "address": "26, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b"
-    },
-    {
-      "id": "student_007",
-      "schoolId": "school_001",
-      "userId": "user_student_007",
-      "admissionNumber": "EPS/2026/0007",
-      "rollNumber": 7,
-      "firstName": "Arjun",
-      "lastName": "Rao",
-      "name": "Arjun Rao",
-      "dateOfBirth": "2017-08-08",
-      "gender": "MALE",
-      "bloodGroup": "AB+",
-      "email": "arjun.rao7@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_003",
-      "address": "27, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a"
-    },
-    {
-      "id": "student_008",
-      "schoolId": "school_001",
-      "userId": "user_student_008",
-      "admissionNumber": "EPS/2026/0008",
-      "rollNumber": 8,
-      "firstName": "Ishita",
-      "lastName": "Das",
-      "name": "Ishita Das",
-      "dateOfBirth": "2014-09-09",
-      "gender": "FEMALE",
-      "bloodGroup": "A+",
-      "email": "ishita.das8@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_003",
-      "address": "28, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b"
-    },
-    {
-      "id": "student_009",
-      "schoolId": "school_001",
-      "userId": "user_student_009",
-      "admissionNumber": "EPS/2026/0009",
-      "rollNumber": 9,
-      "firstName": "Reyansh",
-      "lastName": "Joshi",
-      "name": "Reyansh Joshi",
-      "dateOfBirth": "2015-10-10",
-      "gender": "MALE",
-      "bloodGroup": "B+",
-      "email": "reyansh.joshi9@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_003",
-      "address": "29, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a"
-    },
-    {
-      "id": "student_010",
-      "schoolId": "school_001",
-      "userId": "user_student_010",
-      "admissionNumber": "EPS/2026/0010",
-      "rollNumber": 10,
-      "firstName": "Myra",
-      "lastName": "Nair",
-      "name": "Myra Nair",
-      "dateOfBirth": "2016-11-11",
-      "gender": "FEMALE",
-      "bloodGroup": "O+",
-      "email": "myra.nair10@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_004",
-      "address": "30, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b"
-    },
-    {
-      "id": "student_011",
-      "schoolId": "school_001",
-      "userId": "user_student_011",
-      "admissionNumber": "EPS/2026/0011",
-      "rollNumber": 11,
-      "firstName": "Kabir",
-      "lastName": "Mehta",
-      "name": "Kabir Mehta",
-      "dateOfBirth": "2017-12-12",
-      "gender": "MALE",
-      "bloodGroup": "AB+",
-      "email": "kabir.mehta11@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_004",
-      "address": "31, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a"
-    },
-    {
-      "id": "student_012",
-      "schoolId": "school_001",
-      "userId": "user_student_012",
-      "admissionNumber": "EPS/2026/0012",
-      "rollNumber": 12,
-      "firstName": "Sara",
-      "lastName": "Sharma",
-      "name": "Sara Sharma",
-      "dateOfBirth": "2014-01-13",
-      "gender": "FEMALE",
-      "bloodGroup": "A+",
-      "email": "sara.sharma12@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_004",
-      "address": "32, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_03",
-      "sectionId": "class_03_section_b"
-    },
-    {
-      "id": "student_013",
-      "schoolId": "school_001",
-      "userId": "user_student_013",
-      "admissionNumber": "EPS/2026/0013",
-      "rollNumber": 13,
-      "firstName": "Krishna",
-      "lastName": "Gupta",
-      "name": "Krishna Gupta",
-      "dateOfBirth": "2015-02-14",
-      "gender": "MALE",
-      "bloodGroup": "B+",
-      "email": "krishna.gupta13@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_005",
-      "address": "33, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a"
-    },
-    {
-      "id": "student_014",
-      "schoolId": "school_001",
-      "userId": "user_student_014",
-      "admissionNumber": "EPS/2026/0014",
-      "rollNumber": 14,
-      "firstName": "Kiara",
-      "lastName": "Singh",
-      "name": "Kiara Singh",
-      "dateOfBirth": "2016-03-15",
-      "gender": "FEMALE",
-      "bloodGroup": "O+",
-      "email": "kiara.singh14@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_005",
-      "address": "34, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_03",
-      "sectionId": "class_03_section_b"
-    },
-    {
-      "id": "student_015",
-      "schoolId": "school_001",
-      "userId": "user_student_015",
-      "admissionNumber": "EPS/2026/0015",
-      "rollNumber": 15,
-      "firstName": "Rohan",
-      "lastName": "Kumar",
-      "name": "Rohan Kumar",
-      "dateOfBirth": "2017-04-16",
-      "gender": "MALE",
-      "bloodGroup": "AB+",
-      "email": "rohan.kumar15@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_005",
-      "address": "35, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a"
-    },
-    {
-      "id": "student_016",
-      "schoolId": "school_001",
-      "userId": "user_student_016",
-      "admissionNumber": "EPS/2026/0016",
-      "rollNumber": 16,
-      "firstName": "Meera",
-      "lastName": "Patel",
-      "name": "Meera Patel",
-      "dateOfBirth": "2014-05-17",
-      "gender": "FEMALE",
-      "bloodGroup": "A+",
-      "email": "meera.patel16@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_006",
-      "address": "36, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_04",
-      "sectionId": "class_04_section_b"
-    },
-    {
-      "id": "student_017",
-      "schoolId": "school_001",
-      "userId": "user_student_017",
-      "admissionNumber": "EPS/2026/0017",
-      "rollNumber": 17,
-      "firstName": "Dev",
-      "lastName": "Rao",
-      "name": "Dev Rao",
-      "dateOfBirth": "2015-06-18",
-      "gender": "MALE",
-      "bloodGroup": "B+",
-      "email": "dev.rao17@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_006",
-      "address": "37, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_04",
-      "sectionId": "class_04_section_a"
-    },
-    {
-      "id": "student_018",
-      "schoolId": "school_001",
-      "userId": "user_student_018",
-      "admissionNumber": "EPS/2026/0018",
-      "rollNumber": 18,
-      "firstName": "Saanvi",
-      "lastName": "Das",
-      "name": "Saanvi Das",
-      "dateOfBirth": "2016-07-19",
-      "gender": "FEMALE",
-      "bloodGroup": "O+",
-      "email": "saanvi.das18@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_006",
-      "address": "38, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_04",
-      "sectionId": "class_04_section_b"
-    },
-    {
-      "id": "student_019",
-      "schoolId": "school_001",
-      "userId": "user_student_019",
-      "admissionNumber": "EPS/2026/0019",
-      "rollNumber": 19,
-      "firstName": "Ishaan",
-      "lastName": "Joshi",
-      "name": "Ishaan Joshi",
-      "dateOfBirth": "2017-08-20",
-      "gender": "MALE",
-      "bloodGroup": "AB+",
-      "email": "ishaan.joshi19@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_007",
-      "address": "39, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_04",
-      "sectionId": "class_04_section_a"
-    },
-    {
-      "id": "student_020",
-      "schoolId": "school_001",
-      "userId": "user_student_020",
-      "admissionNumber": "EPS/2026/0020",
-      "rollNumber": 20,
-      "firstName": "Tara",
-      "lastName": "Nair",
-      "name": "Tara Nair",
-      "dateOfBirth": "2014-09-21",
-      "gender": "FEMALE",
-      "bloodGroup": "A+",
-      "email": "tara.nair20@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_007",
-      "address": "40, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_04",
-      "sectionId": "class_04_section_b"
-    },
-    {
-      "id": "student_021",
-      "schoolId": "school_001",
-      "userId": "user_student_021",
-      "admissionNumber": "EPS/2026/0021",
-      "rollNumber": 21,
-      "firstName": "Yash",
-      "lastName": "Mehta",
-      "name": "Yash Mehta",
-      "dateOfBirth": "2015-10-22",
-      "gender": "MALE",
-      "bloodGroup": "B+",
-      "email": "yash.mehta21@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_007",
-      "address": "41, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_05",
-      "sectionId": "class_05_section_a"
-    },
-    {
-      "id": "student_022",
-      "schoolId": "school_001",
-      "userId": "user_student_022",
-      "admissionNumber": "EPS/2026/0022",
-      "rollNumber": 22,
-      "firstName": "Avni",
-      "lastName": "Sharma",
-      "name": "Avni Sharma",
-      "dateOfBirth": "2016-11-23",
-      "gender": "FEMALE",
-      "bloodGroup": "O+",
-      "email": "avni.sharma22@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_008",
-      "address": "42, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_05",
-      "sectionId": "class_05_section_b"
-    },
-    {
-      "id": "student_023",
-      "schoolId": "school_001",
-      "userId": "user_student_023",
-      "admissionNumber": "EPS/2026/0023",
-      "rollNumber": 23,
-      "firstName": "Dhruv",
-      "lastName": "Gupta",
-      "name": "Dhruv Gupta",
-      "dateOfBirth": "2017-12-24",
-      "gender": "MALE",
-      "bloodGroup": "AB+",
-      "email": "dhruv.gupta23@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_008",
-      "address": "43, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_05",
-      "sectionId": "class_05_section_a"
-    },
-    {
-      "id": "student_024",
-      "schoolId": "school_001",
-      "userId": "user_student_024",
-      "admissionNumber": "EPS/2026/0024",
-      "rollNumber": 24,
-      "firstName": "Pari",
-      "lastName": "Singh",
-      "name": "Pari Singh",
-      "dateOfBirth": "2014-01-25",
-      "gender": "FEMALE",
-      "bloodGroup": "A+",
-      "email": "pari.singh24@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_008",
-      "address": "44, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_05",
-      "sectionId": "class_05_section_b"
-    },
-    {
-      "id": "student_025",
-      "schoolId": "school_001",
-      "userId": "user_student_025",
-      "admissionNumber": "EPS/2026/0025",
-      "rollNumber": 25,
-      "firstName": "Manav",
-      "lastName": "Kumar",
-      "name": "Manav Kumar",
-      "dateOfBirth": "2015-02-26",
-      "gender": "MALE",
-      "bloodGroup": "B+",
-      "email": "manav.kumar25@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_009",
-      "address": "45, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_05",
-      "sectionId": "class_05_section_a"
-    },
-    {
-      "id": "student_026",
-      "schoolId": "school_001",
-      "userId": "user_student_026",
-      "admissionNumber": "EPS/2026/0026",
-      "rollNumber": 26,
-      "firstName": "Riya",
-      "lastName": "Patel",
-      "name": "Riya Patel",
-      "dateOfBirth": "2016-03-27",
-      "gender": "FEMALE",
-      "bloodGroup": "O+",
-      "email": "riya.patel26@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_009",
-      "address": "46, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_06",
-      "sectionId": "class_06_section_a"
-    },
-    {
-      "id": "student_027",
-      "schoolId": "school_001",
-      "userId": "user_student_027",
-      "admissionNumber": "EPS/2026/0027",
-      "rollNumber": 27,
-      "firstName": "Aadi",
-      "lastName": "Rao",
-      "name": "Aadi Rao",
-      "dateOfBirth": "2017-04-01",
-      "gender": "MALE",
-      "bloodGroup": "AB+",
-      "email": "aadi.rao27@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_009",
-      "address": "47, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_06",
-      "sectionId": "class_06_section_a"
-    },
-    {
-      "id": "student_028",
-      "schoolId": "school_001",
-      "userId": "user_student_028",
-      "admissionNumber": "EPS/2026/0028",
-      "rollNumber": 28,
-      "firstName": "Navya",
-      "lastName": "Das",
-      "name": "Navya Das",
-      "dateOfBirth": "2014-05-02",
-      "gender": "FEMALE",
-      "bloodGroup": "A+",
-      "email": "navya.das28@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_010",
-      "address": "48, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_06",
-      "sectionId": "class_06_section_a"
-    },
-    {
-      "id": "student_029",
-      "schoolId": "school_001",
-      "userId": "user_student_029",
-      "admissionNumber": "EPS/2026/0029",
-      "rollNumber": 29,
-      "firstName": "Shaurya",
-      "lastName": "Joshi",
-      "name": "Shaurya Joshi",
-      "dateOfBirth": "2015-06-03",
-      "gender": "MALE",
-      "bloodGroup": "B+",
-      "email": "shaurya.joshi29@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_010",
-      "address": "49, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_06",
-      "sectionId": "class_06_section_a"
-    },
-    {
-      "id": "student_030",
-      "schoolId": "school_001",
-      "userId": "user_student_030",
-      "admissionNumber": "EPS/2026/0030",
-      "rollNumber": 30,
-      "firstName": "Ira",
-      "lastName": "Nair",
-      "name": "Ira Nair",
-      "dateOfBirth": "2016-07-04",
-      "gender": "FEMALE",
-      "bloodGroup": "O+",
-      "email": "ira.nair30@student.educartschool.example",
-      "phone": null,
-      "parentId": "parent_010",
-      "address": "50, Park View, New Delhi",
-      "admissionDate": "2026-04-05",
-      "status": "ACTIVE",
-      "classId": "class_06",
-      "sectionId": "class_06_section_a"
-    }
-  ],
-  "parents": [
-    {
-      "id": "parent_001",
-      "schoolId": "school_001",
-      "userId": "user_parent_01",
-      "name": "Rakesh Mehta",
-      "email": "rakesh.mehta@example.com",
-      "phone": "9876501001",
-      "occupation": "Teacher",
-      "address": "11, Green Avenue, New Delhi",
-      "emergencyContact": "9876501001",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "parent_002",
-      "schoolId": "school_001",
-      "userId": null,
-      "name": "Sunita Sharma",
-      "email": "sunita.sharma@example.com",
-      "phone": "9876501002",
-      "occupation": "Engineer",
-      "address": "12, Green Avenue, New Delhi",
-      "emergencyContact": "9876501002",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "parent_003",
-      "schoolId": "school_001",
-      "userId": null,
-      "name": "Amit Gupta",
-      "email": "amit.gupta@example.com",
-      "phone": "9876501003",
-      "occupation": "Doctor",
-      "address": "13, Green Avenue, New Delhi",
-      "emergencyContact": "9876501003",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "parent_004",
-      "schoolId": "school_001",
-      "userId": null,
-      "name": "Neha Singh",
-      "email": "neha.singh@example.com",
-      "phone": "9876501004",
-      "occupation": "Accountant",
-      "address": "14, Green Avenue, New Delhi",
-      "emergencyContact": "9876501004",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "parent_005",
-      "schoolId": "school_001",
-      "userId": null,
-      "name": "Vikas Kumar",
-      "email": "vikas.kumar@example.com",
-      "phone": "9876501005",
-      "occupation": "Business",
-      "address": "15, Green Avenue, New Delhi",
-      "emergencyContact": "9876501005",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "parent_006",
-      "schoolId": "school_001",
-      "userId": null,
-      "name": "Pooja Patel",
-      "email": "pooja.patel@example.com",
-      "phone": "9876501006",
-      "occupation": "Teacher",
-      "address": "16, Green Avenue, New Delhi",
-      "emergencyContact": "9876501006",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "parent_007",
-      "schoolId": "school_001",
-      "userId": null,
-      "name": "Sanjay Rao",
-      "email": "sanjay.rao@example.com",
-      "phone": "9876501007",
-      "occupation": "Engineer",
-      "address": "17, Green Avenue, New Delhi",
-      "emergencyContact": "9876501007",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "parent_008",
-      "schoolId": "school_001",
-      "userId": null,
-      "name": "Meena Das",
-      "email": "meena.das@example.com",
-      "phone": "9876501008",
-      "occupation": "Doctor",
-      "address": "18, Green Avenue, New Delhi",
-      "emergencyContact": "9876501008",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "parent_009",
-      "schoolId": "school_001",
-      "userId": null,
-      "name": "Deepak Joshi",
-      "email": "deepak.joshi@example.com",
-      "phone": "9876501009",
-      "occupation": "Accountant",
-      "address": "19, Green Avenue, New Delhi",
-      "emergencyContact": "9876501009",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "parent_010",
-      "schoolId": "school_001",
-      "userId": null,
-      "name": "Kavita Nair",
-      "email": "kavita.nair@example.com",
-      "phone": "9876501010",
-      "occupation": "Business",
-      "address": "20, Green Avenue, New Delhi",
-      "emergencyContact": "9876501010",
-      "status": "ACTIVE"
-    }
-  ],
-  "teachers": [
-    {
-      "id": "teacher_01",
-      "schoolId": "school_001",
-      "userId": "user_teacher_01",
-      "employeeId": "EMP1001",
-      "name": "Rahul Verma",
-      "email": "rahul.verma@educartschool.example",
-      "phone": "9876511001",
-      "gender": "MALE",
-      "dateOfJoining": "2023-06-01",
-      "qualification": "B.Ed., M.A.",
-      "specialization": "Mathematics",
-      "experienceYears": 3,
-      "employmentType": "FULL_TIME",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "teacher_02",
-      "schoolId": "school_001",
-      "userId": "user_teacher_02",
-      "employeeId": "EMP1002",
-      "name": "Priya Kapoor",
-      "email": "priya.kapoor@educartschool.example",
-      "phone": "9876511002",
-      "gender": "FEMALE",
-      "dateOfJoining": "2024-06-01",
-      "qualification": "B.Ed., M.A.",
-      "specialization": "English",
-      "experienceYears": 4,
-      "employmentType": "FULL_TIME",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "teacher_03",
-      "schoolId": "school_001",
-      "userId": "user_teacher_03",
-      "employeeId": "EMP1003",
-      "name": "Aman Khan",
-      "email": "aman.khan@educartschool.example",
-      "phone": "9876511003",
-      "gender": "MALE",
-      "dateOfJoining": "2022-06-01",
-      "qualification": "B.Ed., M.A.",
-      "specialization": "Science",
-      "experienceYears": 5,
-      "employmentType": "FULL_TIME",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "teacher_04",
-      "schoolId": "school_001",
-      "userId": "user_teacher_04",
-      "employeeId": "EMP1004",
-      "name": "Sneha Iyer",
-      "email": "sneha.iyer@educartschool.example",
-      "phone": "9876511004",
-      "gender": "FEMALE",
-      "dateOfJoining": "2023-06-01",
-      "qualification": "B.Ed., M.A.",
-      "specialization": "Hindi",
-      "experienceYears": 6,
-      "employmentType": "FULL_TIME",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "teacher_05",
-      "schoolId": "school_001",
-      "userId": "user_teacher_05",
-      "employeeId": "EMP1005",
-      "name": "Karan Malhotra",
-      "email": "karan.malhotra@educartschool.example",
-      "phone": "9876511005",
-      "gender": "MALE",
-      "dateOfJoining": "2024-06-01",
-      "qualification": "B.Ed., M.A.",
-      "specialization": "Social Studies",
-      "experienceYears": 7,
-      "employmentType": "FULL_TIME",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "teacher_06",
-      "schoolId": "school_001",
-      "userId": "user_teacher_06",
-      "employeeId": "EMP1006",
-      "name": "Divya Nair",
-      "email": "divya.nair@educartschool.example",
-      "phone": "9876511006",
-      "gender": "FEMALE",
-      "dateOfJoining": "2022-06-01",
-      "qualification": "B.Ed., M.A.",
-      "specialization": "Computer Science",
-      "experienceYears": 8,
-      "employmentType": "FULL_TIME",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "teacher_07",
-      "schoolId": "school_001",
-      "userId": "user_teacher_07",
-      "employeeId": "EMP1007",
-      "name": "Mohit Saini",
-      "email": "mohit.saini@educartschool.example",
-      "phone": "9876511007",
-      "gender": "MALE",
-      "dateOfJoining": "2023-06-01",
-      "qualification": "B.Ed., M.A.",
-      "specialization": "Physical Education",
-      "experienceYears": 9,
-      "employmentType": "FULL_TIME",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "teacher_08",
-      "schoolId": "school_001",
-      "userId": "user_teacher_08",
-      "employeeId": "EMP1008",
-      "name": "Nisha Roy",
-      "email": "nisha.roy@educartschool.example",
-      "phone": "9876511008",
-      "gender": "FEMALE",
-      "dateOfJoining": "2024-06-01",
-      "qualification": "B.Ed., M.A.",
-      "specialization": "Art",
-      "experienceYears": 10,
-      "employmentType": "FULL_TIME",
-      "status": "ACTIVE"
-    }
-  ],
-  "staff": [
-    {
-      "id": "staff_001",
-      "schoolId": "school_001",
-      "employeeId": "STAFF_001",
       "name": "Suresh Yadav",
-      "designation": "Librarian",
-      "category": "LIBRARIAN",
-      "phone": "9876520000",
-      "email": "staff_001@educartschool.example",
-      "dateOfJoining": "2024-07-01",
-      "status": "ACTIVE"
+      "email": "staff@educartcloud.com",
+      "phone": "+91-9000000000",
+      "role": "STAFF",
+      "password": "Demo@123",
+      "status": "ACTIVE",
+      "avatar": null,
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
     },
     {
-      "id": "staff_002",
+      "id": "user_student_01",
       "schoolId": "school_001",
-      "employeeId": "STAFF_002",
-      "name": "Pankaj Kumar",
-      "designation": "Accountant",
-      "category": "ACCOUNTANT",
-      "phone": "9876520000",
-      "email": "staff_002@educartschool.example",
-      "dateOfJoining": "2024-07-01",
-      "status": "ACTIVE"
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@student.educartcloud.com",
+      "phone": "+91-9000000000",
+      "role": "STUDENT",
+      "password": "Demo@123",
+      "status": "ACTIVE",
+      "avatar": null,
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
     },
     {
-      "id": "staff_003",
+      "id": "user_student_02",
       "schoolId": "school_001",
-      "employeeId": "STAFF_003",
-      "name": "Rekha Devi",
-      "designation": "Office Assistant",
-      "category": "OFFICE_ASSISTANT",
-      "phone": "9876520000",
-      "email": "staff_003@educartschool.example",
-      "dateOfJoining": "2024-07-01",
-      "status": "ACTIVE"
+      "name": "Ananya Sharma",
+      "email": "ananya.sharma@student.educartcloud.com",
+      "phone": "+91-9000000000",
+      "role": "STUDENT",
+      "password": "Demo@123",
+      "status": "ACTIVE",
+      "avatar": null,
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
+    },
+    {
+      "id": "user_student_03",
+      "schoolId": "school_001",
+      "name": "Vivaan Mehta",
+      "email": "vivaan.mehta@student.educartcloud.com",
+      "phone": "+91-9000000000",
+      "role": "STUDENT",
+      "password": "Demo@123",
+      "status": "ACTIVE",
+      "avatar": null,
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
+    },
+    {
+      "id": "user_student_04",
+      "schoolId": "school_001",
+      "name": "Isha Gupta",
+      "email": "isha.gupta@student.educartcloud.com",
+      "phone": "+91-9000000000",
+      "role": "STUDENT",
+      "password": "Demo@123",
+      "status": "ACTIVE",
+      "avatar": null,
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
+    },
+    {
+      "id": "user_parent_01",
+      "schoolId": "school_001",
+      "name": "Rohit Sharma",
+      "email": "parent1@educartcloud.com",
+      "phone": "+91-9000000000",
+      "role": "PARENT",
+      "password": "Demo@123",
+      "status": "ACTIVE",
+      "avatar": null,
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
+    },
+    {
+      "id": "user_parent_02",
+      "schoolId": "school_001",
+      "name": "Neha Mehta",
+      "email": "parent2@educartcloud.com",
+      "phone": "+91-9000000000",
+      "role": "PARENT",
+      "password": "Demo@123",
+      "status": "ACTIVE",
+      "avatar": null,
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
+    },
+    {
+      "id": "user_parent_03",
+      "schoolId": "school_001",
+      "name": "Amit Gupta",
+      "email": "parent3@educartcloud.com",
+      "phone": "+91-9000000000",
+      "role": "PARENT",
+      "password": "Demo@123",
+      "status": "ACTIVE",
+      "avatar": null,
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
+    },
+    {
+      "id": "user_accountant_01",
+      "schoolId": "school_001",
+      "name": "Meera Joshi",
+      "email": "accounts@educartcloud.com",
+      "phone": "+91-9000000000",
+      "role": "ACCOUNTANT",
+      "password": "Demo@123",
+      "status": "ACTIVE",
+      "avatar": null,
+      "lastLoginAt": null,
+      "createdAt": "2026-04-01T09:00:00.000Z"
     }
   ],
   "classes": [
@@ -1551,113 +318,123 @@
   ],
   "sections": [
     {
-      "id": "class_01_section_a",
+      "id": "section_01_a",
       "schoolId": "school_001",
       "classId": "class_01",
+      "academicSessionId": "session_2026_27",
       "name": "A",
-      "classTeacherId": "teacher_01",
       "capacity": 35,
-      "roomNumber": "111",
+      "classTeacherId": "teacher_01",
       "status": "ACTIVE"
     },
     {
-      "id": "class_01_section_b",
+      "id": "section_01_b",
       "schoolId": "school_001",
       "classId": "class_01",
+      "academicSessionId": "session_2026_27",
       "name": "B",
-      "classTeacherId": "teacher_02",
       "capacity": 35,
-      "roomNumber": "112",
+      "classTeacherId": "teacher_02",
       "status": "ACTIVE"
     },
     {
-      "id": "class_02_section_a",
+      "id": "section_02_a",
       "schoolId": "school_001",
       "classId": "class_02",
+      "academicSessionId": "session_2026_27",
       "name": "A",
+      "capacity": 35,
       "classTeacherId": "teacher_03",
-      "capacity": 35,
-      "roomNumber": "121",
       "status": "ACTIVE"
     },
     {
-      "id": "class_02_section_b",
+      "id": "section_02_b",
       "schoolId": "school_001",
       "classId": "class_02",
+      "academicSessionId": "session_2026_27",
       "name": "B",
+      "capacity": 35,
       "classTeacherId": "teacher_04",
-      "capacity": 35,
-      "roomNumber": "122",
       "status": "ACTIVE"
     },
     {
-      "id": "class_03_section_a",
+      "id": "section_03_a",
       "schoolId": "school_001",
       "classId": "class_03",
+      "academicSessionId": "session_2026_27",
       "name": "A",
+      "capacity": 35,
       "classTeacherId": "teacher_05",
-      "capacity": 35,
-      "roomNumber": "131",
       "status": "ACTIVE"
     },
     {
-      "id": "class_03_section_b",
+      "id": "section_03_b",
       "schoolId": "school_001",
       "classId": "class_03",
+      "academicSessionId": "session_2026_27",
       "name": "B",
+      "capacity": 35,
       "classTeacherId": "teacher_06",
-      "capacity": 35,
-      "roomNumber": "132",
       "status": "ACTIVE"
     },
     {
-      "id": "class_04_section_a",
+      "id": "section_04_a",
       "schoolId": "school_001",
       "classId": "class_04",
+      "academicSessionId": "session_2026_27",
       "name": "A",
-      "classTeacherId": "teacher_07",
       "capacity": 35,
-      "roomNumber": "141",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "class_04_section_b",
-      "schoolId": "school_001",
-      "classId": "class_04",
-      "name": "B",
-      "classTeacherId": "teacher_08",
-      "capacity": 35,
-      "roomNumber": "142",
-      "status": "ACTIVE"
-    },
-    {
-      "id": "class_05_section_a",
-      "schoolId": "school_001",
-      "classId": "class_05",
-      "name": "A",
       "classTeacherId": "teacher_01",
-      "capacity": 35,
-      "roomNumber": "151",
       "status": "ACTIVE"
     },
     {
-      "id": "class_05_section_b",
+      "id": "section_04_b",
+      "schoolId": "school_001",
+      "classId": "class_04",
+      "academicSessionId": "session_2026_27",
+      "name": "B",
+      "capacity": 35,
+      "classTeacherId": "teacher_02",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "section_05_a",
       "schoolId": "school_001",
       "classId": "class_05",
-      "name": "B",
-      "classTeacherId": "teacher_02",
+      "academicSessionId": "session_2026_27",
+      "name": "A",
       "capacity": 35,
-      "roomNumber": "152",
+      "classTeacherId": "teacher_03",
       "status": "ACTIVE"
     },
     {
-      "id": "class_06_section_a",
+      "id": "section_05_b",
+      "schoolId": "school_001",
+      "classId": "class_05",
+      "academicSessionId": "session_2026_27",
+      "name": "B",
+      "capacity": 35,
+      "classTeacherId": "teacher_04",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "section_06_a",
       "schoolId": "school_001",
       "classId": "class_06",
+      "academicSessionId": "session_2026_27",
       "name": "A",
-      "classTeacherId": "teacher_03",
       "capacity": 35,
-      "roomNumber": "161",
+      "classTeacherId": "teacher_05",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "section_06_b",
+      "schoolId": "school_001",
+      "classId": "class_06",
+      "academicSessionId": "session_2026_27",
+      "name": "B",
+      "capacity": 35,
+      "classTeacherId": "teacher_06",
       "status": "ACTIVE"
     }
   ],
@@ -1667,18 +444,7 @@
       "schoolId": "school_001",
       "name": "Mathematics",
       "code": "MATH",
-      "description": "Mathematics curriculum subject",
-      "teacherIds": [
-        "teacher_01"
-      ],
-      "classIds": [
-        "class_01",
-        "class_02",
-        "class_03",
-        "class_04",
-        "class_05",
-        "class_06"
-      ],
+      "description": "Mathematics curriculum",
       "status": "ACTIVE"
     },
     {
@@ -1686,18 +452,7 @@
       "schoolId": "school_001",
       "name": "English",
       "code": "ENG",
-      "description": "English curriculum subject",
-      "teacherIds": [
-        "teacher_02"
-      ],
-      "classIds": [
-        "class_01",
-        "class_02",
-        "class_03",
-        "class_04",
-        "class_05",
-        "class_06"
-      ],
+      "description": "English curriculum",
       "status": "ACTIVE"
     },
     {
@@ -1705,18 +460,7 @@
       "schoolId": "school_001",
       "name": "Science",
       "code": "SCI",
-      "description": "Science curriculum subject",
-      "teacherIds": [
-        "teacher_03"
-      ],
-      "classIds": [
-        "class_01",
-        "class_02",
-        "class_03",
-        "class_04",
-        "class_05",
-        "class_06"
-      ],
+      "description": "Science curriculum",
       "status": "ACTIVE"
     },
     {
@@ -1724,18 +468,7 @@
       "schoolId": "school_001",
       "name": "Hindi",
       "code": "HIN",
-      "description": "Hindi curriculum subject",
-      "teacherIds": [
-        "teacher_04"
-      ],
-      "classIds": [
-        "class_01",
-        "class_02",
-        "class_03",
-        "class_04",
-        "class_05",
-        "class_06"
-      ],
+      "description": "Hindi curriculum",
       "status": "ACTIVE"
     },
     {
@@ -1743,18 +476,7 @@
       "schoolId": "school_001",
       "name": "Social Studies",
       "code": "SST",
-      "description": "Social Studies curriculum subject",
-      "teacherIds": [
-        "teacher_05"
-      ],
-      "classIds": [
-        "class_01",
-        "class_02",
-        "class_03",
-        "class_04",
-        "class_05",
-        "class_06"
-      ],
+      "description": "Social Studies curriculum",
       "status": "ACTIVE"
     },
     {
@@ -1762,18 +484,7 @@
       "schoolId": "school_001",
       "name": "Computer Science",
       "code": "CS",
-      "description": "Computer Science curriculum subject",
-      "teacherIds": [
-        "teacher_06"
-      ],
-      "classIds": [
-        "class_01",
-        "class_02",
-        "class_03",
-        "class_04",
-        "class_05",
-        "class_06"
-      ],
+      "description": "Computer Science curriculum",
       "status": "ACTIVE"
     },
     {
@@ -1781,18 +492,7 @@
       "schoolId": "school_001",
       "name": "Physical Education",
       "code": "PE",
-      "description": "Physical Education curriculum subject",
-      "teacherIds": [
-        "teacher_07"
-      ],
-      "classIds": [
-        "class_01",
-        "class_02",
-        "class_03",
-        "class_04",
-        "class_05",
-        "class_06"
-      ],
+      "description": "Physical Education curriculum",
       "status": "ACTIVE"
     },
     {
@@ -1800,2581 +500,1027 @@
       "schoolId": "school_001",
       "name": "Art",
       "code": "ART",
-      "description": "Art curriculum subject",
-      "teacherIds": [
-        "teacher_08"
-      ],
-      "classIds": [
-        "class_01",
-        "class_02",
-        "class_03",
-        "class_04",
-        "class_05",
-        "class_06"
-      ],
+      "description": "Art curriculum",
       "status": "ACTIVE"
+    }
+  ],
+  "teachers": [
+    {
+      "id": "teacher_01",
+      "schoolId": "school_001",
+      "userId": "user_teacher_01",
+      "employeeId": "EMP1001",
+      "name": "Rahul Verma",
+      "email": "teacher@educartcloud.com",
+      "phone": "+91-9876511001",
+      "gender": "OTHER",
+      "dateOfJoining": "2023-06-01",
+      "specialization": "Mathematics",
+      "qualification": "Post Graduate",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "teacher_02",
+      "schoolId": "school_001",
+      "userId": "user_teacher_02",
+      "employeeId": "EMP1002",
+      "name": "Priya Kapoor",
+      "email": "priya.kapoor@educartcloud.com",
+      "phone": "+91-9876511001",
+      "gender": "OTHER",
+      "dateOfJoining": "2023-06-01",
+      "specialization": "English",
+      "qualification": "Post Graduate",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "teacher_03",
+      "schoolId": "school_001",
+      "userId": "user_teacher_03",
+      "employeeId": "EMP1003",
+      "name": "Aman Khan",
+      "email": "aman.khan@educartcloud.com",
+      "phone": "+91-9876511001",
+      "gender": "OTHER",
+      "dateOfJoining": "2023-06-01",
+      "specialization": "Science",
+      "qualification": "Post Graduate",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "teacher_04",
+      "schoolId": "school_001",
+      "userId": "user_teacher_04",
+      "employeeId": "EMP1004",
+      "name": "Sneha Iyer",
+      "email": "sneha.iyer@educartcloud.com",
+      "phone": "+91-9876511001",
+      "gender": "OTHER",
+      "dateOfJoining": "2023-06-01",
+      "specialization": "Hindi",
+      "qualification": "Post Graduate",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "teacher_05",
+      "schoolId": "school_001",
+      "userId": "user_teacher_05",
+      "employeeId": "EMP1005",
+      "name": "Karan Malhotra",
+      "email": "karan.malhotra@educartcloud.com",
+      "phone": "+91-9876511001",
+      "gender": "OTHER",
+      "dateOfJoining": "2023-06-01",
+      "specialization": "Social Studies",
+      "qualification": "Post Graduate",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "teacher_06",
+      "schoolId": "school_001",
+      "userId": "user_teacher_06",
+      "employeeId": "EMP1006",
+      "name": "Divya Nair",
+      "email": "divya.nair@educartcloud.com",
+      "phone": "+91-9876511001",
+      "gender": "OTHER",
+      "dateOfJoining": "2023-06-01",
+      "specialization": "Computer Science",
+      "qualification": "Post Graduate",
+      "status": "ACTIVE"
+    }
+  ],
+  "staff": [
+    {
+      "id": "staff_001",
+      "schoolId": "school_001",
+      "userId": "user_staff_01",
+      "employeeId": "STF1001",
+      "name": "Suresh Yadav",
+      "designation": "Librarian",
+      "category": "LIBRARIAN",
+      "phone": "+91-9876520000",
+      "email": "staff@educartcloud.com",
+      "dateOfJoining": "2024-07-01",
+      "status": "ACTIVE"
+    }
+  ],
+  "students": [
+    {
+      "id": "student_001",
+      "schoolId": "school_001",
+      "userId": "user_student_01",
+      "admissionNumber": "STU1001",
+      "name": "Aarav Sharma",
+      "dateOfBirth": "2014-05-12",
+      "gender": "MALE",
+      "bloodGroup": "O+",
+      "phone": null,
+      "email": null,
+      "address": {
+        "city": "New Delhi",
+        "state": "Delhi",
+        "country": "India"
+      },
+      "status": "ACTIVE",
+      "admissionDate": "2026-04-05",
+      "photoUrl": null
+    },
+    {
+      "id": "student_002",
+      "schoolId": "school_001",
+      "userId": "user_student_02",
+      "admissionNumber": "STU1002",
+      "name": "Ananya Sharma",
+      "dateOfBirth": "2017-08-22",
+      "gender": "FEMALE",
+      "bloodGroup": "O+",
+      "phone": null,
+      "email": null,
+      "address": {
+        "city": "New Delhi",
+        "state": "Delhi",
+        "country": "India"
+      },
+      "status": "ACTIVE",
+      "admissionDate": "2026-04-05",
+      "photoUrl": null
+    },
+    {
+      "id": "student_003",
+      "schoolId": "school_001",
+      "userId": "user_student_03",
+      "admissionNumber": "STU1003",
+      "name": "Vivaan Mehta",
+      "dateOfBirth": "2015-02-14",
+      "gender": "MALE",
+      "bloodGroup": "O+",
+      "phone": null,
+      "email": null,
+      "address": {
+        "city": "New Delhi",
+        "state": "Delhi",
+        "country": "India"
+      },
+      "status": "ACTIVE",
+      "admissionDate": "2026-04-05",
+      "photoUrl": null
+    },
+    {
+      "id": "student_004",
+      "schoolId": "school_001",
+      "userId": "user_student_04",
+      "admissionNumber": "STU1004",
+      "name": "Isha Gupta",
+      "dateOfBirth": "2016-11-03",
+      "gender": "FEMALE",
+      "bloodGroup": "O+",
+      "phone": null,
+      "email": null,
+      "address": {
+        "city": "New Delhi",
+        "state": "Delhi",
+        "country": "India"
+      },
+      "status": "ACTIVE",
+      "admissionDate": "2026-04-05",
+      "photoUrl": null
+    }
+  ],
+  "parents": [
+    {
+      "id": "parent_001",
+      "schoolId": "school_001",
+      "userId": "user_parent_01",
+      "name": "Rohit Sharma",
+      "email": "parent1@educartcloud.com",
+      "phone": "+91-9811100001",
+      "occupation": "Professional",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "parent_002",
+      "schoolId": "school_001",
+      "userId": null,
+      "name": "Kavita Sharma",
+      "email": "kavita.sharma@example.com",
+      "phone": "+91-9811100002",
+      "occupation": "Professional",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "parent_003",
+      "schoolId": "school_001",
+      "userId": "user_parent_02",
+      "name": "Neha Mehta",
+      "email": "parent2@educartcloud.com",
+      "phone": "+91-9811100003",
+      "occupation": "Professional",
+      "status": "ACTIVE"
+    },
+    {
+      "id": "parent_004",
+      "schoolId": "school_001",
+      "userId": "user_parent_03",
+      "name": "Amit Gupta",
+      "email": "parent3@educartcloud.com",
+      "phone": "+91-9811100004",
+      "occupation": "Professional",
+      "status": "ACTIVE"
+    }
+  ],
+  "parentStudents": [
+    {
+      "id": "ps_student_001_1",
+      "schoolId": "school_001",
+      "parentId": "parent_001",
+      "studentId": "student_001",
+      "relationship": "FATHER",
+      "isPrimary": true
+    },
+    {
+      "id": "ps_student_001_2",
+      "schoolId": "school_001",
+      "parentId": "parent_002",
+      "studentId": "student_001",
+      "relationship": "MOTHER",
+      "isPrimary": false
+    },
+    {
+      "id": "ps_student_002_1",
+      "schoolId": "school_001",
+      "parentId": "parent_001",
+      "studentId": "student_002",
+      "relationship": "FATHER",
+      "isPrimary": true
+    },
+    {
+      "id": "ps_student_002_2",
+      "schoolId": "school_001",
+      "parentId": "parent_002",
+      "studentId": "student_002",
+      "relationship": "MOTHER",
+      "isPrimary": false
+    },
+    {
+      "id": "ps_student_003_1",
+      "schoolId": "school_001",
+      "parentId": "parent_003",
+      "studentId": "student_003",
+      "relationship": "MOTHER",
+      "isPrimary": true
+    },
+    {
+      "id": "ps_student_004_1",
+      "schoolId": "school_001",
+      "parentId": "parent_004",
+      "studentId": "student_004",
+      "relationship": "FATHER",
+      "isPrimary": true
     }
   ],
   "enrollments": [
     {
-      "id": "enrollment_001",
+      "id": "enr_student_001_2627",
       "schoolId": "school_001",
-      "studentId": null,
+      "studentId": "student_001",
       "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
+      "classId": "class_06",
+      "sectionId": "section_06_a",
       "rollNumber": 1,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
+      "status": "ACTIVE"
     },
     {
-      "id": "enrollment_002",
+      "id": "enr_student_002_2627",
       "schoolId": "school_001",
       "studentId": "student_002",
       "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_b",
+      "classId": "class_03",
+      "sectionId": "section_03_b",
       "rollNumber": 2,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
+      "status": "ACTIVE"
     },
     {
-      "id": "enrollment_003",
+      "id": "enr_student_003_2627",
       "schoolId": "school_001",
       "studentId": "student_003",
       "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
+      "classId": "class_05",
+      "sectionId": "section_05_a",
       "rollNumber": 3,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
+      "status": "ACTIVE"
     },
     {
-      "id": "enrollment_004",
+      "id": "enr_student_004_2627",
       "schoolId": "school_001",
       "studentId": "student_004",
       "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_b",
+      "classId": "class_04",
+      "sectionId": "section_04_b",
       "rollNumber": 4,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
+      "status": "ACTIVE"
+    }
+  ],
+  "teacherAssignments": [
     {
-      "id": "enrollment_005",
+      "id": "ta_01",
       "schoolId": "school_001",
-      "studentId": "student_005",
       "academicSessionId": "session_2026_27",
+      "teacherId": "teacher_01",
       "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "rollNumber": 5,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
+      "sectionId": "section_01_a",
+      "subjectId": "subject_math"
     },
     {
-      "id": "enrollment_006",
+      "id": "ta_02",
       "schoolId": "school_001",
-      "studentId": "student_006",
       "academicSessionId": "session_2026_27",
+      "teacherId": "teacher_02",
       "classId": "class_02",
-      "sectionId": "class_02_section_b",
-      "rollNumber": 6,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
+      "sectionId": "section_02_a",
+      "subjectId": "subject_eng"
     },
     {
-      "id": "enrollment_007",
+      "id": "ta_03",
       "schoolId": "school_001",
-      "studentId": "student_007",
       "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a",
-      "rollNumber": 7,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_008",
-      "schoolId": "school_001",
-      "studentId": "student_008",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b",
-      "rollNumber": 8,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_009",
-      "schoolId": "school_001",
-      "studentId": "student_009",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a",
-      "rollNumber": 9,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_010",
-      "schoolId": "school_001",
-      "studentId": "student_010",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b",
-      "rollNumber": 10,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_011",
-      "schoolId": "school_001",
-      "studentId": "student_011",
-      "academicSessionId": "session_2026_27",
+      "teacherId": "teacher_03",
       "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "rollNumber": 11,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
+      "sectionId": "section_03_a",
+      "subjectId": "subject_sci"
     },
     {
-      "id": "enrollment_012",
+      "id": "ta_04",
       "schoolId": "school_001",
-      "studentId": "student_012",
       "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_b",
-      "rollNumber": 12,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_013",
-      "schoolId": "school_001",
-      "studentId": "student_013",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "rollNumber": 13,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_014",
-      "schoolId": "school_001",
-      "studentId": "student_014",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_b",
-      "rollNumber": 14,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_015",
-      "schoolId": "school_001",
-      "studentId": "student_015",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "rollNumber": 15,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_016",
-      "schoolId": "school_001",
-      "studentId": "student_016",
-      "academicSessionId": "session_2026_27",
+      "teacherId": "teacher_04",
       "classId": "class_04",
-      "sectionId": "class_04_section_b",
-      "rollNumber": 16,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
+      "sectionId": "section_04_a",
+      "subjectId": "subject_hin"
     },
     {
-      "id": "enrollment_017",
+      "id": "ta_05",
       "schoolId": "school_001",
-      "studentId": "student_017",
       "academicSessionId": "session_2026_27",
-      "classId": "class_04",
-      "sectionId": "class_04_section_a",
-      "rollNumber": 17,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_018",
-      "schoolId": "school_001",
-      "studentId": "student_018",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_04",
-      "sectionId": "class_04_section_b",
-      "rollNumber": 18,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_019",
-      "schoolId": "school_001",
-      "studentId": "student_019",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_04",
-      "sectionId": "class_04_section_a",
-      "rollNumber": 19,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_020",
-      "schoolId": "school_001",
-      "studentId": "student_020",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_04",
-      "sectionId": "class_04_section_b",
-      "rollNumber": 20,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_021",
-      "schoolId": "school_001",
-      "studentId": "student_021",
-      "academicSessionId": "session_2026_27",
+      "teacherId": "teacher_05",
       "classId": "class_05",
-      "sectionId": "class_05_section_a",
-      "rollNumber": 21,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
+      "sectionId": "section_05_a",
+      "subjectId": "subject_sst"
     },
     {
-      "id": "enrollment_022",
+      "id": "ta_06",
       "schoolId": "school_001",
-      "studentId": "student_022",
       "academicSessionId": "session_2026_27",
-      "classId": "class_05",
-      "sectionId": "class_05_section_b",
-      "rollNumber": 22,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_023",
-      "schoolId": "school_001",
-      "studentId": "student_023",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_05",
-      "sectionId": "class_05_section_a",
-      "rollNumber": 23,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_024",
-      "schoolId": "school_001",
-      "studentId": "student_024",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_05",
-      "sectionId": "class_05_section_b",
-      "rollNumber": 24,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_025",
-      "schoolId": "school_001",
-      "studentId": "student_025",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_05",
-      "sectionId": "class_05_section_a",
-      "rollNumber": 25,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_026",
-      "schoolId": "school_001",
-      "studentId": "student_026",
-      "academicSessionId": "session_2026_27",
+      "teacherId": "teacher_06",
       "classId": "class_06",
-      "sectionId": "class_06_section_a",
-      "rollNumber": 26,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_027",
-      "schoolId": "school_001",
-      "studentId": "student_027",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_06",
-      "sectionId": "class_06_section_a",
-      "rollNumber": 27,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_028",
-      "schoolId": "school_001",
-      "studentId": "student_028",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_06",
-      "sectionId": "class_06_section_a",
-      "rollNumber": 28,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_029",
-      "schoolId": "school_001",
-      "studentId": "student_029",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_06",
-      "sectionId": "class_06_section_a",
-      "rollNumber": 29,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
-    },
-    {
-      "id": "enrollment_030",
-      "schoolId": "school_001",
-      "studentId": "student_030",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_06",
-      "sectionId": "class_06_section_a",
-      "rollNumber": 30,
-      "status": "ACTIVE",
-      "enrollmentDate": "2026-04-05"
+      "sectionId": "section_06_a",
+      "subjectId": "subject_cs"
     }
   ],
   "attendance": [
     {
-      "id": "attendance_20261214_001",
+      "id": "att_15_student_001",
       "schoolId": "school_001",
-      "studentId": null,
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "date": "2026-12-14",
+      "date": "2026-12-15",
+      "studentId": "student_001",
+      "classId": "class_06",
+      "sectionId": "section_06_a",
       "status": "PRESENT",
       "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
+      "remarks": null
     },
     {
-      "id": "attendance_20261214_002",
+      "id": "att_15_student_002",
       "schoolId": "school_001",
+      "date": "2026-12-15",
       "studentId": "student_002",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_b",
-      "date": "2026-12-14",
+      "classId": "class_03",
+      "sectionId": "section_03_b",
       "status": "PRESENT",
       "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
+      "remarks": null
     },
     {
-      "id": "attendance_20261214_003",
+      "id": "att_15_student_003",
       "schoolId": "school_001",
+      "date": "2026-12-15",
       "studentId": "student_003",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "date": "2026-12-14",
+      "classId": "class_05",
+      "sectionId": "section_05_a",
       "status": "PRESENT",
       "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
+      "remarks": null
     },
     {
-      "id": "attendance_20261214_004",
+      "id": "att_15_student_004",
       "schoolId": "school_001",
+      "date": "2026-12-15",
       "studentId": "student_004",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_b",
-      "date": "2026-12-14",
+      "classId": "class_04",
+      "sectionId": "section_04_b",
       "status": "PRESENT",
       "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
+      "remarks": null
     },
     {
-      "id": "attendance_20261214_005",
+      "id": "att_16_student_001",
       "schoolId": "school_001",
-      "studentId": "student_005",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
+      "studentId": "student_001",
+      "classId": "class_06",
+      "sectionId": "section_06_a",
       "status": "PRESENT",
       "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
+      "remarks": null
     },
     {
-      "id": "attendance_20261214_006",
+      "id": "att_16_student_002",
       "schoolId": "school_001",
-      "studentId": "student_006",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b",
-      "date": "2026-12-14",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261214_007",
-      "schoolId": "school_001",
-      "studentId": "student_007",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a",
-      "date": "2026-12-14",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261214_008",
-      "schoolId": "school_001",
-      "studentId": "student_008",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b",
-      "date": "2026-12-14",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261214_009",
-      "schoolId": "school_001",
-      "studentId": "student_009",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a",
-      "date": "2026-12-14",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261214_010",
-      "schoolId": "school_001",
-      "studentId": "student_010",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b",
-      "date": "2026-12-14",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261214_011",
-      "schoolId": "school_001",
-      "studentId": "student_011",
-      "academicSessionId": "session_2026_27",
+      "date": "2026-12-16",
+      "studentId": "student_002",
       "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "date": "2026-12-14",
-      "status": "LATE",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261214_012",
-      "schoolId": "school_001",
-      "studentId": "student_012",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_b",
-      "date": "2026-12-14",
+      "sectionId": "section_03_b",
       "status": "PRESENT",
       "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
+      "remarks": null
     },
     {
-      "id": "attendance_20261214_013",
+      "id": "att_16_student_003",
       "schoolId": "school_001",
-      "studentId": "student_013",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "date": "2026-12-14",
+      "date": "2026-12-16",
+      "studentId": "student_003",
+      "classId": "class_05",
+      "sectionId": "section_05_a",
       "status": "ABSENT",
       "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
+      "remarks": null
     },
     {
-      "id": "attendance_20261214_014",
+      "id": "att_16_student_004",
       "schoolId": "school_001",
-      "studentId": "student_014",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_b",
-      "date": "2026-12-14",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261214_015",
-      "schoolId": "school_001",
-      "studentId": "student_015",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "date": "2026-12-14",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-14T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261211_001",
-      "schoolId": "school_001",
-      "studentId": null,
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "date": "2026-12-11",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261211_002",
-      "schoolId": "school_001",
-      "studentId": "student_002",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_b",
-      "date": "2026-12-11",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261211_003",
-      "schoolId": "school_001",
-      "studentId": "student_003",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "date": "2026-12-11",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261211_004",
-      "schoolId": "school_001",
+      "date": "2026-12-16",
       "studentId": "student_004",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_b",
-      "date": "2026-12-11",
+      "classId": "class_04",
+      "sectionId": "section_04_b",
       "status": "PRESENT",
       "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
+      "remarks": null
     },
     {
-      "id": "attendance_20261211_005",
+      "id": "att_17_student_001",
       "schoolId": "school_001",
-      "studentId": "student_005",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "date": "2026-12-11",
+      "date": "2026-12-17",
+      "studentId": "student_001",
+      "classId": "class_06",
+      "sectionId": "section_06_a",
       "status": "PRESENT",
       "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
+      "remarks": null
     },
     {
-      "id": "attendance_20261211_006",
+      "id": "att_17_student_002",
       "schoolId": "school_001",
-      "studentId": "student_006",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b",
-      "date": "2026-12-11",
+      "date": "2026-12-17",
+      "studentId": "student_002",
+      "classId": "class_03",
+      "sectionId": "section_03_b",
       "status": "PRESENT",
       "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
+      "remarks": null
     },
     {
-      "id": "attendance_20261211_007",
+      "id": "att_17_student_003",
       "schoolId": "school_001",
-      "studentId": "student_007",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a",
-      "date": "2026-12-11",
+      "date": "2026-12-17",
+      "studentId": "student_003",
+      "classId": "class_05",
+      "sectionId": "section_05_a",
       "status": "PRESENT",
       "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
+      "remarks": null
     },
     {
-      "id": "attendance_20261211_008",
+      "id": "att_17_student_004",
       "schoolId": "school_001",
-      "studentId": "student_008",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b",
-      "date": "2026-12-11",
+      "date": "2026-12-17",
+      "studentId": "student_004",
+      "classId": "class_04",
+      "sectionId": "section_04_b",
+      "status": "PRESENT",
+      "markedBy": "teacher_01",
+      "remarks": null
+    },
+    {
+      "id": "att_18_student_001",
+      "schoolId": "school_001",
+      "date": "2026-12-18",
+      "studentId": "student_001",
+      "classId": "class_06",
+      "sectionId": "section_06_a",
+      "status": "PRESENT",
+      "markedBy": "teacher_01",
+      "remarks": null
+    },
+    {
+      "id": "att_18_student_002",
+      "schoolId": "school_001",
+      "date": "2026-12-18",
+      "studentId": "student_002",
+      "classId": "class_03",
+      "sectionId": "section_03_b",
+      "status": "PRESENT",
+      "markedBy": "teacher_01",
+      "remarks": null
+    },
+    {
+      "id": "att_18_student_003",
+      "schoolId": "school_001",
+      "date": "2026-12-18",
+      "studentId": "student_003",
+      "classId": "class_05",
+      "sectionId": "section_05_a",
+      "status": "PRESENT",
+      "markedBy": "teacher_01",
+      "remarks": null
+    },
+    {
+      "id": "att_18_student_004",
+      "schoolId": "school_001",
+      "date": "2026-12-18",
+      "studentId": "student_004",
+      "classId": "class_04",
+      "sectionId": "section_04_b",
       "status": "LATE",
       "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261211_009",
-      "schoolId": "school_001",
-      "studentId": "student_009",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a",
-      "date": "2026-12-11",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261211_010",
-      "schoolId": "school_001",
-      "studentId": "student_010",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b",
-      "date": "2026-12-11",
-      "status": "ABSENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261211_011",
-      "schoolId": "school_001",
-      "studentId": "student_011",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "date": "2026-12-11",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261211_012",
-      "schoolId": "school_001",
-      "studentId": "student_012",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_b",
-      "date": "2026-12-11",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261211_013",
-      "schoolId": "school_001",
-      "studentId": "student_013",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "date": "2026-12-11",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261211_014",
-      "schoolId": "school_001",
-      "studentId": "student_014",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_b",
-      "date": "2026-12-11",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261211_015",
-      "schoolId": "school_001",
-      "studentId": "student_015",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "date": "2026-12-11",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-11T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_001",
-      "schoolId": "school_001",
-      "studentId": null,
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_002",
-      "schoolId": "school_001",
-      "studentId": "student_002",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_b",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_003",
-      "schoolId": "school_001",
-      "studentId": "student_003",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_004",
-      "schoolId": "school_001",
-      "studentId": "student_004",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_b",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_005",
-      "schoolId": "school_001",
-      "studentId": "student_005",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_006",
-      "schoolId": "school_001",
-      "studentId": "student_006",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_007",
-      "schoolId": "school_001",
-      "studentId": "student_007",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a",
-      "date": "2026-12-10",
-      "status": "LATE",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_008",
-      "schoolId": "school_001",
-      "studentId": "student_008",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_009",
-      "schoolId": "school_001",
-      "studentId": "student_009",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a",
-      "date": "2026-12-10",
-      "status": "ABSENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_010",
-      "schoolId": "school_001",
-      "studentId": "student_010",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_b",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_011",
-      "schoolId": "school_001",
-      "studentId": "student_011",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_012",
-      "schoolId": "school_001",
-      "studentId": "student_012",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_b",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_013",
-      "schoolId": "school_001",
-      "studentId": "student_013",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_014",
-      "schoolId": "school_001",
-      "studentId": "student_014",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_b",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
-    },
-    {
-      "id": "attendance_20261210_015",
-      "schoolId": "school_001",
-      "studentId": "student_015",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "date": "2026-12-10",
-      "status": "PRESENT",
-      "markedBy": "teacher_01",
-      "remarks": null,
-      "createdAt": "2026-12-10T08:15:00.000Z"
+      "remarks": null
     }
   ],
   "timetables": [
     {
-      "id": "timetable_class_01_monday",
+      "id": "timetable_class_01_a",
       "schoolId": "school_001",
       "academicSessionId": "session_2026_27",
       "classId": "class_01",
-      "sectionId": "class_01_section_a",
+      "sectionId": "section_01_a",
       "dayOfWeek": "MONDAY",
       "periods": [
         {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
+          "periodNumber": 1,
+          "startTime": "08:00",
+          "endTime": "08:45",
           "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
+          "teacherId": "teacher_01"
         },
         {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
+          "periodNumber": 2,
+          "startTime": "09:00",
+          "endTime": "09:45",
           "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
+          "teacherId": "teacher_02"
         },
         {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
+          "periodNumber": 3,
+          "startTime": "10:00",
+          "endTime": "10:45",
           "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
+          "teacherId": "teacher_03"
         },
         {
-          "period": 4,
+          "periodNumber": 4,
           "startTime": "11:00",
           "endTime": "11:45",
           "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
+          "teacherId": "teacher_04"
         }
-      ]
+      ],
+      "status": "ACTIVE"
     },
     {
-      "id": "timetable_class_01_tuesday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "dayOfWeek": "TUESDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_01_wednesday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "dayOfWeek": "WEDNESDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_01_thursday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "dayOfWeek": "THURSDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_01_friday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_01",
-      "sectionId": "class_01_section_a",
-      "dayOfWeek": "FRIDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_02_monday",
+      "id": "timetable_class_02_a",
       "schoolId": "school_001",
       "academicSessionId": "session_2026_27",
       "classId": "class_02",
-      "sectionId": "class_02_section_a",
+      "sectionId": "section_02_a",
       "dayOfWeek": "MONDAY",
       "periods": [
         {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
+          "periodNumber": 1,
+          "startTime": "08:00",
+          "endTime": "08:45",
           "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
+          "teacherId": "teacher_01"
         },
         {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
+          "periodNumber": 2,
+          "startTime": "09:00",
+          "endTime": "09:45",
           "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
+          "teacherId": "teacher_02"
         },
         {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
+          "periodNumber": 3,
+          "startTime": "10:00",
+          "endTime": "10:45",
           "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
+          "teacherId": "teacher_03"
         },
         {
-          "period": 4,
+          "periodNumber": 4,
           "startTime": "11:00",
           "endTime": "11:45",
           "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
+          "teacherId": "teacher_04"
         }
-      ]
+      ],
+      "status": "ACTIVE"
     },
     {
-      "id": "timetable_class_02_tuesday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a",
-      "dayOfWeek": "TUESDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_02_wednesday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a",
-      "dayOfWeek": "WEDNESDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_02_thursday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a",
-      "dayOfWeek": "THURSDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_02_friday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_02",
-      "sectionId": "class_02_section_a",
-      "dayOfWeek": "FRIDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_03_monday",
+      "id": "timetable_class_03_a",
       "schoolId": "school_001",
       "academicSessionId": "session_2026_27",
       "classId": "class_03",
-      "sectionId": "class_03_section_a",
+      "sectionId": "section_03_a",
       "dayOfWeek": "MONDAY",
       "periods": [
         {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
+          "periodNumber": 1,
+          "startTime": "08:00",
+          "endTime": "08:45",
           "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
+          "teacherId": "teacher_01"
         },
         {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
+          "periodNumber": 2,
+          "startTime": "09:00",
+          "endTime": "09:45",
           "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
+          "teacherId": "teacher_02"
         },
         {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
+          "periodNumber": 3,
+          "startTime": "10:00",
+          "endTime": "10:45",
           "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
+          "teacherId": "teacher_03"
         },
         {
-          "period": 4,
+          "periodNumber": 4,
           "startTime": "11:00",
           "endTime": "11:45",
           "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
+          "teacherId": "teacher_04"
         }
-      ]
-    },
-    {
-      "id": "timetable_class_03_tuesday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "dayOfWeek": "TUESDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_03_wednesday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "dayOfWeek": "WEDNESDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_03_thursday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "dayOfWeek": "THURSDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_03_friday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_03",
-      "sectionId": "class_03_section_a",
-      "dayOfWeek": "FRIDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_04_monday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_04",
-      "sectionId": "class_04_section_a",
-      "dayOfWeek": "MONDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_04_tuesday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_04",
-      "sectionId": "class_04_section_a",
-      "dayOfWeek": "TUESDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_04_wednesday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_04",
-      "sectionId": "class_04_section_a",
-      "dayOfWeek": "WEDNESDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_04_thursday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_04",
-      "sectionId": "class_04_section_a",
-      "dayOfWeek": "THURSDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_04_friday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_04",
-      "sectionId": "class_04_section_a",
-      "dayOfWeek": "FRIDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_05_monday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_05",
-      "sectionId": "class_05_section_a",
-      "dayOfWeek": "MONDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_05_tuesday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_05",
-      "sectionId": "class_05_section_a",
-      "dayOfWeek": "TUESDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_05_wednesday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_05",
-      "sectionId": "class_05_section_a",
-      "dayOfWeek": "WEDNESDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_05_thursday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_05",
-      "sectionId": "class_05_section_a",
-      "dayOfWeek": "THURSDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
-    },
-    {
-      "id": "timetable_class_05_friday",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "classId": "class_05",
-      "sectionId": "class_05_section_a",
-      "dayOfWeek": "FRIDAY",
-      "periods": [
-        {
-          "period": 1,
-          "startTime": "08:30",
-          "endTime": "09:15",
-          "subjectId": "subject_math",
-          "teacherId": "teacher_01",
-          "room": "101"
-        },
-        {
-          "period": 2,
-          "startTime": "09:15",
-          "endTime": "10:00",
-          "subjectId": "subject_eng",
-          "teacherId": "teacher_02",
-          "room": "101"
-        },
-        {
-          "period": 3,
-          "startTime": "10:15",
-          "endTime": "11:00",
-          "subjectId": "subject_sci",
-          "teacherId": "teacher_03",
-          "room": "101"
-        },
-        {
-          "period": 4,
-          "startTime": "11:00",
-          "endTime": "11:45",
-          "subjectId": "subject_hin",
-          "teacherId": "teacher_04",
-          "room": "101"
-        }
-      ]
+      ],
+      "status": "ACTIVE"
     }
   ],
-  "examinations": [
+  "exams": [
     {
-      "id": "exam_001",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "name": "Unit Test 1",
-      "type": "UNIT_TEST",
-      "startDate": "2026-07-15",
-      "endDate": "2026-07-20",
-      "classIds": [
-        "class_01",
-        "class_02",
-        "class_03",
-        "class_04",
-        "class_05",
-        "class_06"
-      ],
-      "status": "COMPLETED"
-    },
-    {
-      "id": "exam_002",
+      "id": "exam_mid_2627",
       "schoolId": "school_001",
       "academicSessionId": "session_2026_27",
       "name": "Half Yearly Examination",
-      "type": "HALF_YEARLY",
+      "type": "MID_TERM",
       "startDate": "2026-09-10",
-      "endDate": "2026-09-25",
-      "classIds": [
-        "class_01",
-        "class_02",
-        "class_03",
-        "class_04",
-        "class_05",
-        "class_06"
-      ],
+      "endDate": "2026-09-20",
       "status": "COMPLETED"
+    },
+    {
+      "id": "exam_winter_2627",
+      "schoolId": "school_001",
+      "academicSessionId": "session_2026_27",
+      "name": "Winter Examination",
+      "type": "TERM",
+      "startDate": "2026-12-28",
+      "endDate": "2027-01-08",
+      "status": "SCHEDULED"
+    }
+  ],
+  "examSubjects": [
+    {
+      "id": "exsub_subject_math",
+      "schoolId": "school_001",
+      "examId": "exam_mid_2627",
+      "subjectId": "subject_math",
+      "maxMarks": 100,
+      "examDate": "2026-09-12"
+    },
+    {
+      "id": "exsub_subject_eng",
+      "schoolId": "school_001",
+      "examId": "exam_mid_2627",
+      "subjectId": "subject_eng",
+      "maxMarks": 100,
+      "examDate": "2026-09-12"
+    },
+    {
+      "id": "exsub_subject_sci",
+      "schoolId": "school_001",
+      "examId": "exam_mid_2627",
+      "subjectId": "subject_sci",
+      "maxMarks": 100,
+      "examDate": "2026-09-12"
+    },
+    {
+      "id": "exsub_subject_hin",
+      "schoolId": "school_001",
+      "examId": "exam_mid_2627",
+      "subjectId": "subject_hin",
+      "maxMarks": 100,
+      "examDate": "2026-09-12"
+    },
+    {
+      "id": "exsub_subject_sst",
+      "schoolId": "school_001",
+      "examId": "exam_mid_2627",
+      "subjectId": "subject_sst",
+      "maxMarks": 100,
+      "examDate": "2026-09-12"
+    },
+    {
+      "id": "exsub_subject_cs",
+      "schoolId": "school_001",
+      "examId": "exam_mid_2627",
+      "subjectId": "subject_cs",
+      "maxMarks": 100,
+      "examDate": "2026-09-12"
     }
   ],
   "marks": [
     {
-      "id": "mark_001_1",
+      "id": "mark_student_001_subject_math",
       "schoolId": "school_001",
-      "studentId": null,
-      "examinationId": "exam_002",
+      "examId": "exam_mid_2627",
+      "studentId": "student_001",
       "subjectId": "subject_math",
-      "classId": "class_01",
-      "obtainedMarks": 70,
-      "maximumMarks": 100,
+      "marksObtained": 78,
+      "maxMarks": 100,
       "grade": "A",
-      "remarks": "Good performance"
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
     },
     {
-      "id": "mark_001_2",
+      "id": "mark_student_001_subject_eng",
       "schoolId": "school_001",
-      "studentId": null,
-      "examinationId": "exam_002",
+      "examId": "exam_mid_2627",
+      "studentId": "student_001",
       "subjectId": "subject_eng",
-      "classId": "class_01",
-      "obtainedMarks": 75,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_001_3",
-      "schoolId": "school_001",
-      "studentId": null,
-      "examinationId": "exam_002",
-      "subjectId": "subject_sci",
-      "classId": "class_01",
-      "obtainedMarks": 80,
-      "maximumMarks": 100,
+      "marksObtained": 80,
+      "maxMarks": 100,
       "grade": "A",
-      "remarks": "Good performance"
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
     },
     {
-      "id": "mark_002_1",
+      "id": "mark_student_001_subject_sci",
       "schoolId": "school_001",
+      "examId": "exam_mid_2627",
+      "studentId": "student_001",
+      "subjectId": "subject_sci",
+      "marksObtained": 82,
+      "maxMarks": 100,
+      "grade": "A",
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "mark_student_001_subject_hin",
+      "schoolId": "school_001",
+      "examId": "exam_mid_2627",
+      "studentId": "student_001",
+      "subjectId": "subject_hin",
+      "marksObtained": 84,
+      "maxMarks": 100,
+      "grade": "A",
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "mark_student_002_subject_math",
+      "schoolId": "school_001",
+      "examId": "exam_mid_2627",
       "studentId": "student_002",
-      "examinationId": "exam_002",
       "subjectId": "subject_math",
-      "classId": "class_01",
-      "obtainedMarks": 73,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
+      "marksObtained": 81,
+      "maxMarks": 100,
+      "grade": "A",
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
     },
     {
-      "id": "mark_002_2",
+      "id": "mark_student_002_subject_eng",
       "schoolId": "school_001",
+      "examId": "exam_mid_2627",
       "studentId": "student_002",
-      "examinationId": "exam_002",
       "subjectId": "subject_eng",
-      "classId": "class_01",
-      "obtainedMarks": 78,
-      "maximumMarks": 100,
+      "marksObtained": 83,
+      "maxMarks": 100,
       "grade": "A",
-      "remarks": "Good performance"
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
     },
     {
-      "id": "mark_002_3",
+      "id": "mark_student_002_subject_sci",
       "schoolId": "school_001",
+      "examId": "exam_mid_2627",
       "studentId": "student_002",
-      "examinationId": "exam_002",
       "subjectId": "subject_sci",
-      "classId": "class_01",
-      "obtainedMarks": 83,
-      "maximumMarks": 100,
+      "marksObtained": 85,
+      "maxMarks": 100,
       "grade": "A",
-      "remarks": "Good performance"
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
     },
     {
-      "id": "mark_003_1",
+      "id": "mark_student_002_subject_hin",
       "schoolId": "school_001",
+      "examId": "exam_mid_2627",
+      "studentId": "student_002",
+      "subjectId": "subject_hin",
+      "marksObtained": 87,
+      "maxMarks": 100,
+      "grade": "A",
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "mark_student_003_subject_math",
+      "schoolId": "school_001",
+      "examId": "exam_mid_2627",
       "studentId": "student_003",
-      "examinationId": "exam_002",
       "subjectId": "subject_math",
-      "classId": "class_01",
-      "obtainedMarks": 76,
-      "maximumMarks": 100,
+      "marksObtained": 84,
+      "maxMarks": 100,
       "grade": "A",
-      "remarks": "Good performance"
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
     },
     {
-      "id": "mark_003_2",
+      "id": "mark_student_003_subject_eng",
       "schoolId": "school_001",
+      "examId": "exam_mid_2627",
       "studentId": "student_003",
-      "examinationId": "exam_002",
       "subjectId": "subject_eng",
-      "classId": "class_01",
-      "obtainedMarks": 81,
-      "maximumMarks": 100,
+      "marksObtained": 86,
+      "maxMarks": 100,
       "grade": "A",
-      "remarks": "Good performance"
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
     },
     {
-      "id": "mark_003_3",
+      "id": "mark_student_003_subject_sci",
       "schoolId": "school_001",
+      "examId": "exam_mid_2627",
       "studentId": "student_003",
-      "examinationId": "exam_002",
       "subjectId": "subject_sci",
-      "classId": "class_01",
-      "obtainedMarks": 86,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
+      "marksObtained": 88,
+      "maxMarks": 100,
+      "grade": "A",
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
     },
     {
-      "id": "mark_004_1",
+      "id": "mark_student_003_subject_hin",
       "schoolId": "school_001",
+      "examId": "exam_mid_2627",
+      "studentId": "student_003",
+      "subjectId": "subject_hin",
+      "marksObtained": 90,
+      "maxMarks": 100,
+      "grade": "A",
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
+    },
+    {
+      "id": "mark_student_004_subject_math",
+      "schoolId": "school_001",
+      "examId": "exam_mid_2627",
       "studentId": "student_004",
-      "examinationId": "exam_002",
       "subjectId": "subject_math",
-      "classId": "class_01",
-      "obtainedMarks": 79,
-      "maximumMarks": 100,
+      "marksObtained": 87,
+      "maxMarks": 100,
       "grade": "A",
-      "remarks": "Good performance"
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
     },
     {
-      "id": "mark_004_2",
+      "id": "mark_student_004_subject_eng",
       "schoolId": "school_001",
+      "examId": "exam_mid_2627",
       "studentId": "student_004",
-      "examinationId": "exam_002",
       "subjectId": "subject_eng",
-      "classId": "class_01",
-      "obtainedMarks": 84,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
+      "marksObtained": 89,
+      "maxMarks": 100,
+      "grade": "A",
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
     },
     {
-      "id": "mark_004_3",
+      "id": "mark_student_004_subject_sci",
       "schoolId": "school_001",
+      "examId": "exam_mid_2627",
       "studentId": "student_004",
-      "examinationId": "exam_002",
       "subjectId": "subject_sci",
-      "classId": "class_01",
-      "obtainedMarks": 89,
-      "maximumMarks": 100,
+      "marksObtained": 91,
+      "maxMarks": 100,
       "grade": "A",
-      "remarks": "Good performance"
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
     },
     {
-      "id": "mark_005_1",
+      "id": "mark_student_004_subject_hin",
       "schoolId": "school_001",
-      "studentId": "student_005",
-      "examinationId": "exam_002",
+      "examId": "exam_mid_2627",
+      "studentId": "student_004",
+      "subjectId": "subject_hin",
+      "marksObtained": 93,
+      "maxMarks": 100,
+      "grade": "A",
+      "remarks": "Good progress",
+      "enteredBy": "teacher_01",
+      "status": "PUBLISHED"
+    }
+  ],
+  "homework": [
+    {
+      "id": "hw_001",
+      "schoolId": "school_001",
+      "academicSessionId": "session_2026_27",
+      "title": "Algebra practice questions",
+      "description": "Complete exercise 4.1, questions 1-10.",
+      "classId": "class_06",
+      "sectionId": "section_06_a",
       "subjectId": "subject_math",
-      "classId": "class_01",
-      "obtainedMarks": 82,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
+      "teacherId": "teacher_01",
+      "assignedDate": "2026-12-18",
+      "dueDate": "2026-12-22",
+      "attachmentUrl": null,
+      "status": "PUBLISHED"
     },
     {
-      "id": "mark_005_2",
+      "id": "hw_002",
       "schoolId": "school_001",
-      "studentId": "student_005",
-      "examinationId": "exam_002",
-      "subjectId": "subject_eng",
-      "classId": "class_01",
-      "obtainedMarks": 87,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_005_3",
-      "schoolId": "school_001",
-      "studentId": "student_005",
-      "examinationId": "exam_002",
+      "academicSessionId": "session_2026_27",
+      "title": "Science chapter summary",
+      "description": "Write a summary of the chapter on materials.",
+      "classId": "class_06",
+      "sectionId": "section_06_a",
       "subjectId": "subject_sci",
-      "classId": "class_01",
-      "obtainedMarks": 92,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
+      "teacherId": "teacher_03",
+      "assignedDate": "2026-12-17",
+      "dueDate": "2026-12-21",
+      "attachmentUrl": null,
+      "status": "PUBLISHED"
+    }
+  ],
+  "homeworkSubmissions": [
+    {
+      "id": "hws_001",
+      "schoolId": "school_001",
+      "homeworkId": "hw_001",
+      "studentId": "student_001",
+      "submittedAt": "2026-12-19T08:30:00.000Z",
+      "answerText": "Completed in notebook.",
+      "attachmentUrl": null,
+      "status": "SUBMITTED",
+      "marks": null,
+      "feedback": null
     },
     {
-      "id": "mark_006_1",
+      "id": "hws_002",
       "schoolId": "school_001",
-      "studentId": "student_006",
-      "examinationId": "exam_002",
-      "subjectId": "subject_math",
-      "classId": "class_02",
-      "obtainedMarks": 85,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_006_2",
-      "schoolId": "school_001",
-      "studentId": "student_006",
-      "examinationId": "exam_002",
-      "subjectId": "subject_eng",
-      "classId": "class_02",
-      "obtainedMarks": 90,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_006_3",
-      "schoolId": "school_001",
-      "studentId": "student_006",
-      "examinationId": "exam_002",
-      "subjectId": "subject_sci",
-      "classId": "class_02",
-      "obtainedMarks": 95,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_007_1",
-      "schoolId": "school_001",
-      "studentId": "student_007",
-      "examinationId": "exam_002",
-      "subjectId": "subject_math",
-      "classId": "class_02",
-      "obtainedMarks": 88,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_007_2",
-      "schoolId": "school_001",
-      "studentId": "student_007",
-      "examinationId": "exam_002",
-      "subjectId": "subject_eng",
-      "classId": "class_02",
-      "obtainedMarks": 93,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_007_3",
-      "schoolId": "school_001",
-      "studentId": "student_007",
-      "examinationId": "exam_002",
-      "subjectId": "subject_sci",
-      "classId": "class_02",
-      "obtainedMarks": 98,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_008_1",
-      "schoolId": "school_001",
-      "studentId": "student_008",
-      "examinationId": "exam_002",
-      "subjectId": "subject_math",
-      "classId": "class_02",
-      "obtainedMarks": 91,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_008_2",
-      "schoolId": "school_001",
-      "studentId": "student_008",
-      "examinationId": "exam_002",
-      "subjectId": "subject_eng",
-      "classId": "class_02",
-      "obtainedMarks": 96,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_008_3",
-      "schoolId": "school_001",
-      "studentId": "student_008",
-      "examinationId": "exam_002",
-      "subjectId": "subject_sci",
-      "classId": "class_02",
-      "obtainedMarks": 63,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_009_1",
-      "schoolId": "school_001",
-      "studentId": "student_009",
-      "examinationId": "exam_002",
-      "subjectId": "subject_math",
-      "classId": "class_02",
-      "obtainedMarks": 94,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_009_2",
-      "schoolId": "school_001",
-      "studentId": "student_009",
-      "examinationId": "exam_002",
-      "subjectId": "subject_eng",
-      "classId": "class_02",
-      "obtainedMarks": 99,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_009_3",
-      "schoolId": "school_001",
-      "studentId": "student_009",
-      "examinationId": "exam_002",
-      "subjectId": "subject_sci",
-      "classId": "class_02",
-      "obtainedMarks": 66,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_010_1",
-      "schoolId": "school_001",
-      "studentId": "student_010",
-      "examinationId": "exam_002",
-      "subjectId": "subject_math",
-      "classId": "class_02",
-      "obtainedMarks": 97,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_010_2",
-      "schoolId": "school_001",
-      "studentId": "student_010",
-      "examinationId": "exam_002",
-      "subjectId": "subject_eng",
-      "classId": "class_02",
-      "obtainedMarks": 64,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_010_3",
-      "schoolId": "school_001",
-      "studentId": "student_010",
-      "examinationId": "exam_002",
-      "subjectId": "subject_sci",
-      "classId": "class_02",
-      "obtainedMarks": 69,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_011_1",
-      "schoolId": "school_001",
-      "studentId": "student_011",
-      "examinationId": "exam_002",
-      "subjectId": "subject_math",
-      "classId": "class_03",
-      "obtainedMarks": 62,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_011_2",
-      "schoolId": "school_001",
-      "studentId": "student_011",
-      "examinationId": "exam_002",
-      "subjectId": "subject_eng",
-      "classId": "class_03",
-      "obtainedMarks": 67,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_011_3",
-      "schoolId": "school_001",
-      "studentId": "student_011",
-      "examinationId": "exam_002",
-      "subjectId": "subject_sci",
-      "classId": "class_03",
-      "obtainedMarks": 72,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_012_1",
-      "schoolId": "school_001",
-      "studentId": "student_012",
-      "examinationId": "exam_002",
-      "subjectId": "subject_math",
-      "classId": "class_03",
-      "obtainedMarks": 65,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_012_2",
-      "schoolId": "school_001",
-      "studentId": "student_012",
-      "examinationId": "exam_002",
-      "subjectId": "subject_eng",
-      "classId": "class_03",
-      "obtainedMarks": 70,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_012_3",
-      "schoolId": "school_001",
-      "studentId": "student_012",
-      "examinationId": "exam_002",
-      "subjectId": "subject_sci",
-      "classId": "class_03",
-      "obtainedMarks": 75,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_013_1",
-      "schoolId": "school_001",
-      "studentId": "student_013",
-      "examinationId": "exam_002",
-      "subjectId": "subject_math",
-      "classId": "class_03",
-      "obtainedMarks": 68,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_013_2",
-      "schoolId": "school_001",
-      "studentId": "student_013",
-      "examinationId": "exam_002",
-      "subjectId": "subject_eng",
-      "classId": "class_03",
-      "obtainedMarks": 73,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_013_3",
-      "schoolId": "school_001",
-      "studentId": "student_013",
-      "examinationId": "exam_002",
-      "subjectId": "subject_sci",
-      "classId": "class_03",
-      "obtainedMarks": 78,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_014_1",
-      "schoolId": "school_001",
-      "studentId": "student_014",
-      "examinationId": "exam_002",
-      "subjectId": "subject_math",
-      "classId": "class_03",
-      "obtainedMarks": 71,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_014_2",
-      "schoolId": "school_001",
-      "studentId": "student_014",
-      "examinationId": "exam_002",
-      "subjectId": "subject_eng",
-      "classId": "class_03",
-      "obtainedMarks": 76,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_014_3",
-      "schoolId": "school_001",
-      "studentId": "student_014",
-      "examinationId": "exam_002",
-      "subjectId": "subject_sci",
-      "classId": "class_03",
-      "obtainedMarks": 81,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_015_1",
-      "schoolId": "school_001",
-      "studentId": "student_015",
-      "examinationId": "exam_002",
-      "subjectId": "subject_math",
-      "classId": "class_03",
-      "obtainedMarks": 74,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_015_2",
-      "schoolId": "school_001",
-      "studentId": "student_015",
-      "examinationId": "exam_002",
-      "subjectId": "subject_eng",
-      "classId": "class_03",
-      "obtainedMarks": 79,
-      "maximumMarks": 100,
-      "grade": "A",
-      "remarks": "Good performance"
-    },
-    {
-      "id": "mark_015_3",
-      "schoolId": "school_001",
-      "studentId": "student_015",
-      "examinationId": "exam_002",
-      "subjectId": "subject_sci",
-      "classId": "class_03",
-      "obtainedMarks": 84,
-      "maximumMarks": 100,
-      "grade": "B",
-      "remarks": "Good performance"
+      "homeworkId": "hw_002",
+      "studentId": "student_001",
+      "submittedAt": null,
+      "answerText": null,
+      "attachmentUrl": null,
+      "status": "PENDING",
+      "marks": null,
+      "feedback": null
     }
   ],
   "feeStructures": [
     {
-      "id": "fee_tuition",
+      "id": "fee_annual_2627",
       "schoolId": "school_001",
       "academicSessionId": "session_2026_27",
-      "name": "Tuition Fee",
-      "amount": 2500,
-      "frequency": "MONTHLY",
-      "applicableClassIds": [
+      "name": "Annual School Fee",
+      "classIds": [
         "class_01",
         "class_02",
         "class_03",
@@ -4382,17 +1528,30 @@
         "class_05",
         "class_06"
       ],
-      "isMandatory": true,
+      "components": [
+        {
+          "name": "Tuition Fee",
+          "amount": 36000
+        },
+        {
+          "name": "Development Fee",
+          "amount": 6000
+        },
+        {
+          "name": "Activity Fee",
+          "amount": 3000
+        }
+      ],
+      "totalAmount": 45000,
+      "frequency": "ANNUAL",
       "status": "ACTIVE"
     },
     {
-      "id": "fee_transport",
+      "id": "fee_transport_2627",
       "schoolId": "school_001",
       "academicSessionId": "session_2026_27",
       "name": "Transport Fee",
-      "amount": 1200,
-      "frequency": "MONTHLY",
-      "applicableClassIds": [
+      "classIds": [
         "class_01",
         "class_02",
         "class_03",
@@ -4400,1302 +1559,319 @@
         "class_05",
         "class_06"
       ],
-      "isMandatory": true,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "fee_activity",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "name": "Activity Fee",
-      "amount": 1500,
-      "frequency": "YEARLY",
-      "applicableClassIds": [
-        "class_01",
-        "class_02",
-        "class_03",
-        "class_04",
-        "class_05",
-        "class_06"
+      "components": [
+        {
+          "name": "Transport Fee",
+          "amount": 12000
+        }
       ],
-      "isMandatory": true,
-      "status": "ACTIVE"
-    },
-    {
-      "id": "fee_exam",
-      "schoolId": "school_001",
-      "academicSessionId": "session_2026_27",
-      "name": "Examination Fee",
-      "amount": 800,
-      "frequency": "YEARLY",
-      "applicableClassIds": [
-        "class_01",
-        "class_02",
-        "class_03",
-        "class_04",
-        "class_05",
-        "class_06"
-      ],
-      "isMandatory": true,
+      "totalAmount": 12000,
+      "frequency": "ANNUAL",
       "status": "ACTIVE"
     }
   ],
   "studentFees": [
     {
-      "id": "student_fee_001",
+      "id": "sf_student_001_annual",
       "schoolId": "school_001",
-      "studentId": null,
       "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 2500,
-      "dueAmount": 2300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
+      "studentId": "student_001",
+      "feeStructureId": "fee_annual_2627",
+      "totalAmount": 45000,
+      "discountAmount": 0,
+      "paidAmount": 30000,
+      "balanceAmount": 15000,
+      "dueDate": "2026-12-31",
+      "status": "PARTIALLY_PAID"
     },
     {
-      "id": "student_fee_002",
+      "id": "sf_student_002_annual",
       "schoolId": "school_001",
+      "academicSessionId": "session_2026_27",
       "studentId": "student_002",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 3700,
-      "dueAmount": 1100,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
+      "feeStructureId": "fee_annual_2627",
+      "totalAmount": 45000,
+      "discountAmount": 0,
+      "paidAmount": 25000,
+      "balanceAmount": 20000,
+      "dueDate": "2026-12-31",
+      "status": "PARTIALLY_PAID"
     },
     {
-      "id": "student_fee_003",
+      "id": "sf_student_003_annual",
       "schoolId": "school_001",
+      "academicSessionId": "session_2026_27",
       "studentId": "student_003",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam",
-        "fee_transport"
-      ],
-      "totalAmount": 6000,
-      "paidAmount": 1500,
-      "dueAmount": 4500,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
+      "feeStructureId": "fee_annual_2627",
+      "totalAmount": 45000,
+      "discountAmount": 0,
+      "paidAmount": 45000,
+      "balanceAmount": 0,
+      "dueDate": "2026-12-31",
+      "status": "PAID"
     },
     {
-      "id": "student_fee_004",
+      "id": "sf_student_004_annual",
       "schoolId": "school_001",
+      "academicSessionId": "session_2026_27",
       "studentId": "student_004",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 4800,
-      "dueAmount": 0,
-      "currency": "INR",
-      "status": "PAID",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_005",
-      "schoolId": "school_001",
-      "studentId": "student_005",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 2500,
-      "dueAmount": 2300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_006",
-      "schoolId": "school_001",
-      "studentId": "student_006",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam",
-        "fee_transport"
-      ],
-      "totalAmount": 6000,
-      "paidAmount": 3700,
-      "dueAmount": 2300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_007",
-      "schoolId": "school_001",
-      "studentId": "student_007",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 1500,
-      "dueAmount": 3300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_008",
-      "schoolId": "school_001",
-      "studentId": "student_008",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 4800,
-      "dueAmount": 0,
-      "currency": "INR",
-      "status": "PAID",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_009",
-      "schoolId": "school_001",
-      "studentId": "student_009",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam",
-        "fee_transport"
-      ],
-      "totalAmount": 6000,
-      "paidAmount": 2500,
-      "dueAmount": 3500,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_010",
-      "schoolId": "school_001",
-      "studentId": "student_010",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 3700,
-      "dueAmount": 1100,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_011",
-      "schoolId": "school_001",
-      "studentId": "student_011",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 1500,
-      "dueAmount": 3300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_012",
-      "schoolId": "school_001",
-      "studentId": "student_012",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam",
-        "fee_transport"
-      ],
-      "totalAmount": 6000,
-      "paidAmount": 6000,
-      "dueAmount": 0,
-      "currency": "INR",
-      "status": "PAID",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_013",
-      "schoolId": "school_001",
-      "studentId": "student_013",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 2500,
-      "dueAmount": 2300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_014",
-      "schoolId": "school_001",
-      "studentId": "student_014",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 3700,
-      "dueAmount": 1100,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_015",
-      "schoolId": "school_001",
-      "studentId": "student_015",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam",
-        "fee_transport"
-      ],
-      "totalAmount": 6000,
-      "paidAmount": 1500,
-      "dueAmount": 4500,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_016",
-      "schoolId": "school_001",
-      "studentId": "student_016",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 4800,
-      "dueAmount": 0,
-      "currency": "INR",
-      "status": "PAID",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_017",
-      "schoolId": "school_001",
-      "studentId": "student_017",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 2500,
-      "dueAmount": 2300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_018",
-      "schoolId": "school_001",
-      "studentId": "student_018",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam",
-        "fee_transport"
-      ],
-      "totalAmount": 6000,
-      "paidAmount": 3700,
-      "dueAmount": 2300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_019",
-      "schoolId": "school_001",
-      "studentId": "student_019",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 1500,
-      "dueAmount": 3300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_020",
-      "schoolId": "school_001",
-      "studentId": "student_020",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 4800,
-      "dueAmount": 0,
-      "currency": "INR",
-      "status": "PAID",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_021",
-      "schoolId": "school_001",
-      "studentId": "student_021",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam",
-        "fee_transport"
-      ],
-      "totalAmount": 6000,
-      "paidAmount": 2500,
-      "dueAmount": 3500,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_022",
-      "schoolId": "school_001",
-      "studentId": "student_022",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 3700,
-      "dueAmount": 1100,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_023",
-      "schoolId": "school_001",
-      "studentId": "student_023",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 1500,
-      "dueAmount": 3300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_024",
-      "schoolId": "school_001",
-      "studentId": "student_024",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam",
-        "fee_transport"
-      ],
-      "totalAmount": 6000,
-      "paidAmount": 6000,
-      "dueAmount": 0,
-      "currency": "INR",
-      "status": "PAID",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_025",
-      "schoolId": "school_001",
-      "studentId": "student_025",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 2500,
-      "dueAmount": 2300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_026",
-      "schoolId": "school_001",
-      "studentId": "student_026",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 3700,
-      "dueAmount": 1100,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_027",
-      "schoolId": "school_001",
-      "studentId": "student_027",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam",
-        "fee_transport"
-      ],
-      "totalAmount": 6000,
-      "paidAmount": 1500,
-      "dueAmount": 4500,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_028",
-      "schoolId": "school_001",
-      "studentId": "student_028",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 4800,
-      "dueAmount": 0,
-      "currency": "INR",
-      "status": "PAID",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_029",
-      "schoolId": "school_001",
-      "studentId": "student_029",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam"
-      ],
-      "totalAmount": 4800,
-      "paidAmount": 2500,
-      "dueAmount": 2300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
-    },
-    {
-      "id": "student_fee_030",
-      "schoolId": "school_001",
-      "studentId": "student_030",
-      "academicSessionId": "session_2026_27",
-      "feeStructureIds": [
-        "fee_tuition",
-        "fee_activity",
-        "fee_exam",
-        "fee_transport"
-      ],
-      "totalAmount": 6000,
-      "paidAmount": 3700,
-      "dueAmount": 2300,
-      "currency": "INR",
-      "status": "PARTIAL",
-      "dueDate": "2026-12-31"
+      "feeStructureId": "fee_annual_2627",
+      "totalAmount": 45000,
+      "discountAmount": 0,
+      "paidAmount": 15000,
+      "balanceAmount": 30000,
+      "dueDate": "2026-12-31",
+      "status": "PARTIALLY_PAID"
     }
   ],
   "payments": [
     {
-      "id": "payment_001",
+      "id": "pay_001",
       "schoolId": "school_001",
-      "studentId": null,
-      "studentFeeId": "student_fee_001",
-      "receiptNumber": "REC-2026-0001",
-      "amount": 2500,
-      "currency": "INR",
-      "method": "UPI",
-      "transactionReference": "DEMO-TXN-00001",
-      "paymentDate": "2026-12-02",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
+      "studentId": "student_001",
+      "studentFeeId": "sf_student_001_annual",
+      "receiptNumber": "RCT20260001",
+      "amount": 10000,
+      "paymentDate": "2026-12-10",
+      "paymentMethod": "ONLINE",
+      "transactionReference": "TXN20260001",
+      "receivedBy": "user_accountant_01",
+      "status": "SUCCESS"
     },
     {
-      "id": "payment_002",
+      "id": "pay_002",
       "schoolId": "school_001",
       "studentId": "student_002",
-      "studentFeeId": "student_fee_002",
-      "receiptNumber": "REC-2026-0002",
-      "amount": 3700,
-      "currency": "INR",
-      "method": "BANK_TRANSFER",
-      "transactionReference": "DEMO-TXN-00002",
-      "paymentDate": "2026-12-03",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
+      "studentFeeId": "sf_student_002_annual",
+      "receiptNumber": "RCT20260002",
+      "amount": 10000,
+      "paymentDate": "2026-12-11",
+      "paymentMethod": "CASH",
+      "transactionReference": null,
+      "receivedBy": "user_accountant_01",
+      "status": "SUCCESS"
     },
     {
-      "id": "payment_003",
+      "id": "pay_003",
       "schoolId": "school_001",
       "studentId": "student_003",
-      "studentFeeId": "student_fee_003",
-      "receiptNumber": "REC-2026-0003",
-      "amount": 1500,
-      "currency": "INR",
-      "method": "CASH",
-      "transactionReference": "DEMO-TXN-00003",
-      "paymentDate": "2026-12-04",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
+      "studentFeeId": "sf_student_003_annual",
+      "receiptNumber": "RCT20260003",
+      "amount": 15000,
+      "paymentDate": "2026-12-12",
+      "paymentMethod": "ONLINE",
+      "transactionReference": "TXN20260003",
+      "receivedBy": "user_accountant_01",
+      "status": "SUCCESS"
     },
     {
-      "id": "payment_004",
+      "id": "pay_004",
       "schoolId": "school_001",
       "studentId": "student_004",
-      "studentFeeId": "student_fee_004",
-      "receiptNumber": "REC-2026-0004",
-      "amount": 4800,
-      "currency": "INR",
-      "method": "UPI",
-      "transactionReference": "DEMO-TXN-00004",
-      "paymentDate": "2026-12-05",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_005",
-      "schoolId": "school_001",
-      "studentId": "student_005",
-      "studentFeeId": "student_fee_005",
-      "receiptNumber": "REC-2026-0005",
-      "amount": 2500,
-      "currency": "INR",
-      "method": "BANK_TRANSFER",
-      "transactionReference": "DEMO-TXN-00005",
-      "paymentDate": "2026-12-06",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_006",
-      "schoolId": "school_001",
-      "studentId": "student_006",
-      "studentFeeId": "student_fee_006",
-      "receiptNumber": "REC-2026-0006",
-      "amount": 3700,
-      "currency": "INR",
-      "method": "CASH",
-      "transactionReference": "DEMO-TXN-00006",
-      "paymentDate": "2026-12-07",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_007",
-      "schoolId": "school_001",
-      "studentId": "student_007",
-      "studentFeeId": "student_fee_007",
-      "receiptNumber": "REC-2026-0007",
-      "amount": 1500,
-      "currency": "INR",
-      "method": "UPI",
-      "transactionReference": "DEMO-TXN-00007",
-      "paymentDate": "2026-12-08",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_008",
-      "schoolId": "school_001",
-      "studentId": "student_008",
-      "studentFeeId": "student_fee_008",
-      "receiptNumber": "REC-2026-0008",
-      "amount": 4800,
-      "currency": "INR",
-      "method": "BANK_TRANSFER",
-      "transactionReference": "DEMO-TXN-00008",
-      "paymentDate": "2026-12-09",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_009",
-      "schoolId": "school_001",
-      "studentId": "student_009",
-      "studentFeeId": "student_fee_009",
-      "receiptNumber": "REC-2026-0009",
-      "amount": 2500,
-      "currency": "INR",
-      "method": "CASH",
-      "transactionReference": "DEMO-TXN-00009",
-      "paymentDate": "2026-12-10",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_010",
-      "schoolId": "school_001",
-      "studentId": "student_010",
-      "studentFeeId": "student_fee_010",
-      "receiptNumber": "REC-2026-0010",
-      "amount": 3700,
-      "currency": "INR",
-      "method": "UPI",
-      "transactionReference": "DEMO-TXN-00010",
-      "paymentDate": "2026-12-11",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_011",
-      "schoolId": "school_001",
-      "studentId": "student_011",
-      "studentFeeId": "student_fee_011",
-      "receiptNumber": "REC-2026-0011",
-      "amount": 1500,
-      "currency": "INR",
-      "method": "BANK_TRANSFER",
-      "transactionReference": "DEMO-TXN-00011",
-      "paymentDate": "2026-12-12",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_012",
-      "schoolId": "school_001",
-      "studentId": "student_012",
-      "studentFeeId": "student_fee_012",
-      "receiptNumber": "REC-2026-0012",
-      "amount": 6000,
-      "currency": "INR",
-      "method": "CASH",
-      "transactionReference": "DEMO-TXN-00012",
+      "studentFeeId": "sf_student_004_annual",
+      "receiptNumber": "RCT20260004",
+      "amount": 5000,
       "paymentDate": "2026-12-13",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_013",
-      "schoolId": "school_001",
-      "studentId": "student_013",
-      "studentFeeId": "student_fee_013",
-      "receiptNumber": "REC-2026-0013",
-      "amount": 2500,
-      "currency": "INR",
-      "method": "UPI",
-      "transactionReference": "DEMO-TXN-00013",
-      "paymentDate": "2026-12-14",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_014",
-      "schoolId": "school_001",
-      "studentId": "student_014",
-      "studentFeeId": "student_fee_014",
-      "receiptNumber": "REC-2026-0014",
-      "amount": 3700,
-      "currency": "INR",
-      "method": "BANK_TRANSFER",
-      "transactionReference": "DEMO-TXN-00014",
-      "paymentDate": "2026-12-15",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_015",
-      "schoolId": "school_001",
-      "studentId": "student_015",
-      "studentFeeId": "student_fee_015",
-      "receiptNumber": "REC-2026-0015",
-      "amount": 1500,
-      "currency": "INR",
-      "method": "CASH",
-      "transactionReference": "DEMO-TXN-00015",
-      "paymentDate": "2026-12-01",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_016",
-      "schoolId": "school_001",
-      "studentId": "student_016",
-      "studentFeeId": "student_fee_016",
-      "receiptNumber": "REC-2026-0016",
-      "amount": 4800,
-      "currency": "INR",
-      "method": "UPI",
-      "transactionReference": "DEMO-TXN-00016",
-      "paymentDate": "2026-12-02",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_017",
-      "schoolId": "school_001",
-      "studentId": "student_017",
-      "studentFeeId": "student_fee_017",
-      "receiptNumber": "REC-2026-0017",
-      "amount": 2500,
-      "currency": "INR",
-      "method": "BANK_TRANSFER",
-      "transactionReference": "DEMO-TXN-00017",
-      "paymentDate": "2026-12-03",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_018",
-      "schoolId": "school_001",
-      "studentId": "student_018",
-      "studentFeeId": "student_fee_018",
-      "receiptNumber": "REC-2026-0018",
-      "amount": 3700,
-      "currency": "INR",
-      "method": "CASH",
-      "transactionReference": "DEMO-TXN-00018",
-      "paymentDate": "2026-12-04",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_019",
-      "schoolId": "school_001",
-      "studentId": "student_019",
-      "studentFeeId": "student_fee_019",
-      "receiptNumber": "REC-2026-0019",
-      "amount": 1500,
-      "currency": "INR",
-      "method": "UPI",
-      "transactionReference": "DEMO-TXN-00019",
-      "paymentDate": "2026-12-05",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_020",
-      "schoolId": "school_001",
-      "studentId": "student_020",
-      "studentFeeId": "student_fee_020",
-      "receiptNumber": "REC-2026-0020",
-      "amount": 4800,
-      "currency": "INR",
-      "method": "BANK_TRANSFER",
-      "transactionReference": "DEMO-TXN-00020",
-      "paymentDate": "2026-12-06",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_021",
-      "schoolId": "school_001",
-      "studentId": "student_021",
-      "studentFeeId": "student_fee_021",
-      "receiptNumber": "REC-2026-0021",
-      "amount": 2500,
-      "currency": "INR",
-      "method": "CASH",
-      "transactionReference": "DEMO-TXN-00021",
-      "paymentDate": "2026-12-07",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_022",
-      "schoolId": "school_001",
-      "studentId": "student_022",
-      "studentFeeId": "student_fee_022",
-      "receiptNumber": "REC-2026-0022",
-      "amount": 3700,
-      "currency": "INR",
-      "method": "UPI",
-      "transactionReference": "DEMO-TXN-00022",
-      "paymentDate": "2026-12-08",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_023",
-      "schoolId": "school_001",
-      "studentId": "student_023",
-      "studentFeeId": "student_fee_023",
-      "receiptNumber": "REC-2026-0023",
-      "amount": 1500,
-      "currency": "INR",
-      "method": "BANK_TRANSFER",
-      "transactionReference": "DEMO-TXN-00023",
-      "paymentDate": "2026-12-09",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_024",
-      "schoolId": "school_001",
-      "studentId": "student_024",
-      "studentFeeId": "student_fee_024",
-      "receiptNumber": "REC-2026-0024",
-      "amount": 6000,
-      "currency": "INR",
-      "method": "CASH",
-      "transactionReference": "DEMO-TXN-00024",
-      "paymentDate": "2026-12-10",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_025",
-      "schoolId": "school_001",
-      "studentId": "student_025",
-      "studentFeeId": "student_fee_025",
-      "receiptNumber": "REC-2026-0025",
-      "amount": 2500,
-      "currency": "INR",
-      "method": "UPI",
-      "transactionReference": "DEMO-TXN-00025",
-      "paymentDate": "2026-12-11",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_026",
-      "schoolId": "school_001",
-      "studentId": "student_026",
-      "studentFeeId": "student_fee_026",
-      "receiptNumber": "REC-2026-0026",
-      "amount": 3700,
-      "currency": "INR",
-      "method": "BANK_TRANSFER",
-      "transactionReference": "DEMO-TXN-00026",
-      "paymentDate": "2026-12-12",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_027",
-      "schoolId": "school_001",
-      "studentId": "student_027",
-      "studentFeeId": "student_fee_027",
-      "receiptNumber": "REC-2026-0027",
-      "amount": 1500,
-      "currency": "INR",
-      "method": "CASH",
-      "transactionReference": "DEMO-TXN-00027",
-      "paymentDate": "2026-12-13",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_028",
-      "schoolId": "school_001",
-      "studentId": "student_028",
-      "studentFeeId": "student_fee_028",
-      "receiptNumber": "REC-2026-0028",
-      "amount": 4800,
-      "currency": "INR",
-      "method": "UPI",
-      "transactionReference": "DEMO-TXN-00028",
-      "paymentDate": "2026-12-14",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_029",
-      "schoolId": "school_001",
-      "studentId": "student_029",
-      "studentFeeId": "student_fee_029",
-      "receiptNumber": "REC-2026-0029",
-      "amount": 2500,
-      "currency": "INR",
-      "method": "BANK_TRANSFER",
-      "transactionReference": "DEMO-TXN-00029",
-      "paymentDate": "2026-12-15",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    },
-    {
-      "id": "payment_030",
-      "schoolId": "school_001",
-      "studentId": "student_030",
-      "studentFeeId": "student_fee_030",
-      "receiptNumber": "REC-2026-0030",
-      "amount": 3700,
-      "currency": "INR",
-      "method": "CASH",
-      "transactionReference": "DEMO-TXN-00030",
-      "paymentDate": "2026-12-01",
-      "status": "SUCCESS",
-      "receivedBy": "user_admin"
-    }
-  ],
-  "homework": [
-    {
-      "id": "homework_001",
-      "schoolId": "school_001",
-      "title": "Fractions practice",
-      "description": "Solve questions 1–10 from exercise 4.",
-      "subjectId": "subject_math",
-      "teacherId": "teacher_01",
-      "classId": "class_01",
-      "sectionIds": [
-        "class_01_section_a",
-        "class_01_section_b"
-      ],
-      "academicSessionId": "session_2026_27",
-      "assignedDate": "2026-12-15",
-      "dueDate": "2026-12-18",
-      "attachments": [],
-      "status": "PUBLISHED"
-    },
-    {
-      "id": "homework_002",
-      "schoolId": "school_001",
-      "title": "Reading comprehension",
-      "description": "Read the passage and answer the questions.",
-      "subjectId": "subject_eng",
-      "teacherId": "teacher_02",
-      "classId": "class_02",
-      "sectionIds": [
-        "class_02_section_a",
-        "class_02_section_b"
-      ],
-      "academicSessionId": "session_2026_27",
-      "assignedDate": "2026-12-15",
-      "dueDate": "2026-12-19",
-      "attachments": [],
-      "status": "PUBLISHED"
-    },
-    {
-      "id": "homework_003",
-      "schoolId": "school_001",
-      "title": "Plants around us",
-      "description": "Draw and label parts of a plant.",
-      "subjectId": "subject_sci",
-      "teacherId": "teacher_03",
-      "classId": "class_03",
-      "sectionIds": [
-        "class_03_section_a",
-        "class_03_section_b"
-      ],
-      "academicSessionId": "session_2026_27",
-      "assignedDate": "2026-12-15",
-      "dueDate": "2026-12-20",
-      "attachments": [],
-      "status": "PUBLISHED"
-    },
-    {
-      "id": "homework_004",
-      "schoolId": "school_001",
-      "title": "Hindi writing",
-      "description": "Write five sentences about your school.",
-      "subjectId": "subject_hin",
-      "teacherId": "teacher_04",
-      "classId": "class_01",
-      "sectionIds": [
-        "class_01_section_a",
-        "class_01_section_b"
-      ],
-      "academicSessionId": "session_2026_27",
-      "assignedDate": "2026-12-15",
-      "dueDate": "2026-12-20",
-      "attachments": [],
-      "status": "PUBLISHED"
-    },
-    {
-      "id": "homework_005",
-      "schoolId": "school_001",
-      "title": "Our neighbourhood",
-      "description": "Prepare a short note on community helpers.",
-      "subjectId": "subject_sst",
-      "teacherId": "teacher_05",
-      "classId": "class_04",
-      "sectionIds": [
-        "class_04_section_a",
-        "class_04_section_b"
-      ],
-      "academicSessionId": "session_2026_27",
-      "assignedDate": "2026-12-15",
-      "dueDate": "2026-12-21",
-      "attachments": [],
-      "status": "PUBLISHED"
+      "paymentMethod": "CASH",
+      "transactionReference": null,
+      "receivedBy": "user_accountant_01",
+      "status": "SUCCESS"
     }
   ],
   "announcements": [
     {
-      "id": "announcement_001",
+      "id": "ann_001",
       "schoolId": "school_001",
-      "title": "Winter break notice",
-      "message": "The school winter break schedule will be shared with families shortly.",
+      "title": "Winter Examination Schedule",
+      "message": "The winter examination schedule is now available. Please check the examination section.",
       "audience": [
         "ALL"
       ],
-      "publishedBy": "user_admin",
-      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "publishedBy": "user_principal_01",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
       "status": "PUBLISHED"
     },
     {
-      "id": "announcement_002",
+      "id": "ann_002",
       "schoolId": "school_001",
-      "title": "Parent-teacher meeting",
-      "message": "Parent-teacher meetings are scheduled for the coming Saturday.",
-      "audience": [
-        "PARENT"
-      ],
-      "publishedBy": "user_principal",
-      "publishedAt": "2026-12-12T09:00:00.000Z",
-      "status": "PUBLISHED"
-    },
-    {
-      "id": "announcement_003",
-      "schoolId": "school_001",
-      "title": "Annual sports practice",
-      "message": "Students participating in sports events should report to the sports ground after assembly.",
+      "title": "School Closed on Sunday",
+      "message": "The school campus will remain closed on Sunday.",
       "audience": [
         "STUDENT",
+        "PARENT",
         "TEACHER"
       ],
-      "publishedBy": "user_admin",
-      "publishedAt": "2026-12-14T08:30:00.000Z",
+      "publishedBy": "user_admin_01",
+      "publishedAt": "2026-12-17T09:00:00.000Z",
       "status": "PUBLISHED"
     }
   ],
   "notifications": [
     {
-      "id": "notification_001",
+      "id": "notif_001",
       "schoolId": "school_001",
-      "userId": "user_admin",
-      "title": "Welcome to EducartCloud",
-      "message": "Your demo account is ready. Explore your dashboard.",
-      "type": "INFO",
+      "userId": "user_admin_01",
+      "title": "New admission",
+      "message": "A new student admission has been recorded.",
+      "type": "ADMISSION",
       "isRead": false,
-      "createdAt": "2026-12-15T09:00:00.000Z"
+      "createdAt": "2026-12-19T08:30:00.000Z"
     },
     {
-      "id": "notification_002",
+      "id": "notif_002",
       "schoolId": "school_001",
-      "userId": "user_principal",
-      "title": "Welcome to EducartCloud",
-      "message": "Your demo account is ready. Explore your dashboard.",
-      "type": "INFO",
+      "userId": "user_principal_01",
+      "title": "Leave request pending",
+      "message": "A teacher leave request requires review.",
+      "type": "LEAVE_REQUEST",
       "isRead": false,
-      "createdAt": "2026-12-15T09:00:00.000Z"
+      "createdAt": "2026-12-19T07:45:00.000Z"
     },
     {
-      "id": "notification_003",
-      "schoolId": "school_001",
-      "userId": "user_teacher_01",
-      "title": "Welcome to EducartCloud",
-      "message": "Your demo account is ready. Explore your dashboard.",
-      "type": "INFO",
-      "isRead": false,
-      "createdAt": "2026-12-15T09:00:00.000Z"
-    },
-    {
-      "id": "notification_004",
-      "schoolId": "school_001",
-      "userId": "user_student_01",
-      "title": "Welcome to EducartCloud",
-      "message": "Your demo account is ready. Explore your dashboard.",
-      "type": "INFO",
-      "isRead": false,
-      "createdAt": "2026-12-15T09:00:00.000Z"
-    },
-    {
-      "id": "notification_005",
+      "id": "notif_003",
       "schoolId": "school_001",
       "userId": "user_parent_01",
-      "title": "Welcome to EducartCloud",
-      "message": "Your demo account is ready. Explore your dashboard.",
-      "type": "INFO",
-      "isRead": false,
-      "createdAt": "2026-12-15T09:00:00.000Z"
+      "title": "Homework assigned",
+      "message": "New mathematics homework has been assigned to Aarav.",
+      "type": "HOMEWORK",
+      "isRead": true,
+      "createdAt": "2026-12-18T10:00:00.000Z"
     }
   ],
   "events": [
     {
       "id": "event_001",
       "schoolId": "school_001",
-      "title": "Parent-Teacher Meeting",
-      "description": "Term progress discussion with parents.",
-      "eventDate": "2026-12-19",
-      "startTime": "09:00",
-      "endTime": "13:00",
-      "venue": "School Auditorium",
+      "title": "Monthly Staff Meeting",
+      "description": "Monthly academic and operational review.",
+      "startAt": "2026-12-20T10:00:00.000Z",
+      "endAt": "2026-12-20T11:30:00.000Z",
+      "venue": "Conference Hall",
       "audience": [
-        "PARENT",
-        "TEACHER"
-      ]
+        "TEACHER",
+        "STAFF",
+        "PRINCIPAL"
+      ],
+      "createdBy": "user_admin_01",
+      "status": "SCHEDULED"
     },
     {
       "id": "event_002",
       "schoolId": "school_001",
       "title": "Annual Sports Day",
-      "description": "Inter-house sports activities.",
-      "eventDate": "2027-01-15",
-      "startTime": "08:00",
-      "endTime": "14:00",
+      "description": "Annual inter-house sports activities.",
+      "startAt": "2026-12-23T09:00:00.000Z",
+      "endAt": "2026-12-23T15:00:00.000Z",
       "venue": "School Ground",
       "audience": [
         "ALL"
-      ]
+      ],
+      "createdBy": "user_principal_01",
+      "status": "SCHEDULED"
     },
     {
       "id": "event_003",
       "schoolId": "school_001",
-      "title": "Republic Day Celebration",
-      "description": "Flag hoisting and cultural programme.",
-      "eventDate": "2027-01-26",
-      "startTime": "08:30",
-      "endTime": "11:30",
-      "venue": "School Ground",
+      "title": "Winter Examination",
+      "description": "Winter term examinations.",
+      "startAt": "2026-12-28T08:30:00.000Z",
+      "endAt": "2027-01-08T13:00:00.000Z",
+      "venue": "Assigned Classrooms",
       "audience": [
-        "ALL"
-      ]
+        "STUDENT",
+        "TEACHER",
+        "PARENT"
+      ],
+      "createdBy": "user_principal_01",
+      "status": "SCHEDULED"
     }
   ],
   "leaveRequests": [
     {
       "id": "leave_001",
       "schoolId": "school_001",
-      "userId": "user_teacher_01",
-      "employeeId": "EMP1001",
+      "requesterUserId": "user_teacher_01",
+      "requesterRole": "TEACHER",
       "leaveType": "CASUAL",
-      "fromDate": "2026-12-22",
-      "toDate": "2026-12-23",
+      "fromDate": "2026-12-24",
+      "toDate": "2026-12-24",
       "reason": "Personal work",
       "status": "PENDING",
-      "appliedAt": "2026-12-15T10:00:00.000Z"
+      "reviewedBy": null,
+      "reviewedAt": null,
+      "createdAt": "2026-12-18T11:00:00.000Z"
     },
     {
       "id": "leave_002",
       "schoolId": "school_001",
-      "userId": "user_student_001",
-      "studentId": null,
+      "requesterUserId": "user_staff_01",
+      "requesterRole": "STAFF",
       "leaveType": "SICK",
-      "fromDate": "2026-12-08",
-      "toDate": "2026-12-08",
+      "fromDate": "2026-12-15",
+      "toDate": "2026-12-16",
       "reason": "Not feeling well",
       "status": "APPROVED",
-      "appliedAt": "2026-12-07T10:00:00.000Z"
+      "reviewedBy": "user_admin_01",
+      "reviewedAt": "2026-12-14T12:00:00.000Z",
+      "createdAt": "2026-12-14T08:00:00.000Z"
+    }
+  ],
+  "departments": [
+    {
+      "id": "dept_academics",
+      "schoolId": "school_001",
+      "name": "Academics",
+      "headUserId": "user_principal_01"
+    },
+    {
+      "id": "dept_admin",
+      "schoolId": "school_001",
+      "name": "Administration",
+      "headUserId": "user_admin_01"
+    },
+    {
+      "id": "dept_accounts",
+      "schoolId": "school_001",
+      "name": "Accounts",
+      "headUserId": "user_accountant_01"
     }
   ],
   "auditLogs": [
     {
-      "id": "audit_001",
+      "id": "log_001",
       "schoolId": "school_001",
-      "userId": "user_admin",
-      "action": "SCHOOL_CREATED",
-      "entity": "school",
-      "entityId": "school_001",
-      "description": "Demo school record created.",
-      "createdAt": "2026-04-01T09:00:00.000Z"
+      "userId": "user_admin_01",
+      "action": "STUDENT_CREATED",
+      "entity": "students",
+      "entityId": "student_001",
+      "description": "Created student Aarav Sharma",
+      "ipAddress": "127.0.0.1",
+      "createdAt": "2026-12-19T08:20:00.000Z"
     },
     {
-      "id": "audit_002",
+      "id": "log_002",
       "schoolId": "school_001",
-      "userId": "user_admin",
-      "action": "STUDENT_ADDED",
-      "entity": "student",
-      "entityId": "student_001",
-      "description": "Demo student record added.",
-      "createdAt": "2026-04-05T09:00:00.000Z"
+      "userId": "user_accountant_01",
+      "action": "PAYMENT_RECORDED",
+      "entity": "payments",
+      "entityId": "pay_001",
+      "description": "Recorded fee payment RCT20260001",
+      "ipAddress": "127.0.0.1",
+      "createdAt": "2026-12-19T08:25:00.000Z"
     }
   ],
-  "_meta": {
-    "project": "EducartCloud School ERP",
-    "purpose": "JSON Server development seed data only",
-    "generatedFor": "React + Node.js School ERP prototype",
-    "defaultSchoolId": "school_001",
-    "defaultAcademicSessionId": "session_2026_27",
-    "demoCredentials": [
-      {
-        "role": "ADMIN",
-        "email": "admin@educartcloud.com",
-        "password": "admin123"
-      },
-      {
-        "role": "PRINCIPAL",
-        "email": "principal@educartcloud.com",
-        "password": "123456"
-      },
-      {
-        "role": "TEACHER",
-        "email": "teacher@educartcloud.com",
-        "password": "123456"
-      },
-      {
-        "role": "STUDENT",
-        "email": "student@educartcloud.com",
-        "password": "123456"
-      },
-      {
-        "role": "PARENT",
-        "email": "parent@educartcloud.com",
-        "password": "123456"
-      }
-    ],
-    "notes": [
-      "All records are fictional demo data.",
-      "Passwords are plain text only for local JSON Server prototyping.",
-      "Do not deploy this file or use these credentials in production.",
-      "IDs are stable string identifiers suitable for JSON Server."
-    ]
-  },
-  "$schema": "./node_modules/json-server/schema.json"
+  "schoolSettings": [
+    {
+      "id": "settings_school_001",
+      "schoolId": "school_001",
+      "currency": "INR",
+      "timezone": "Asia/Kolkata",
+      "dateFormat": "DD-MM-YYYY",
+      "academicSessionId": "session_2026_27",
+      "attendanceMarkingCutoff": "10:00",
+      "allowParentLogin": true,
+      "allowStudentLogin": true,
+      "updatedAt": "2026-12-01T09:00:00.000Z"
+    }
+  ]
 }

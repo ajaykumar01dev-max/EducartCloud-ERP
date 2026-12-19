@@ -15,9 +15,12 @@ import ResetPassword from "../features/auth/pages/ResetPassword";
 import ProtectedRoute from "../../src/routes/ProtectedRoute";
 import PublicRoute from "../../src/routes/PublicRoute";
 import Notfound from "../Notfound";
-import Unauthorized from "../Unauthorized";
+import Unauthorized from "../components/Unauthorized";
 import AdminRoutes from "./AdminRoutes";
 import TeacherRouts from "./TeacherRouts";
+import PrincipalRoutes from "./PrincipalRoutes";
+import StudentRoutes from "./StudentRoutes";
+import ParentRoutes from "./ParentRoutes";
 
 // Role-based dashboard URLs
 export const roleRoutes = {
@@ -37,6 +40,12 @@ export default function AppRoutes() {
         {/* ================= PUBLIC ROUTES ================= */}
 
         <Route element={<PublicRoute />}>
+          {/* Home route */}
+          <Route
+            path="/"
+            element={<Navigate to="/login" replace />}
+          />
+
           <Route path="/login" element={<Login />} />
 
           <Route
@@ -63,14 +72,14 @@ export default function AppRoutes() {
 
         {/* ================= PRINCIPAL ================= */}
 
-        {/* <Route
+        <Route
           element={<ProtectedRoute allowedRoles={["PRINCIPAL"]} />}
         >
           <Route
-            path="/principal/dashboard"
-            element={<Dashboard />}
+            path="/principal/*"
+            element={<PrincipalRoutes />}
           />
-        </Route> */}
+        </Route>
 
         {/* ================= TEACHER ================= */}
 
@@ -84,26 +93,26 @@ export default function AppRoutes() {
         </Route>
 
         {/* ================= STUDENT ================= */}
-        {/* 
+
         <Route
           element={<ProtectedRoute allowedRoles={["STUDENT"]} />}
         >
           <Route
-            path="/student/dashboard"
-            element={<Dashboard />}
+            path="/student/*"
+            element={<StudentRoutes />}
           />
-        </Route> */}
+        </Route>
 
         {/* ================= PARENT ================= */}
 
-        {/* <Route
+        <Route
           element={<ProtectedRoute allowedRoles={["PARENT"]} />}
         >
           <Route
-            path="/parent/dashboard"
-            element={<Dashboard />}
+            path="/parent/*"
+            element={<ParentRoutes />}
           />
-        </Route> */}
+        </Route>
 
         {/* ================= ACCOUNTANT ================= */}
 

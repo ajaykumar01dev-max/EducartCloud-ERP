@@ -2,11 +2,12 @@ import { Routes, Route, Navigate } from "react-router-dom";
 
 import AdminLayout from "../features/admin/components/layout/AdminLayout";
 
-import Dashboard from "../features/admin/pages/Dashboard";
+import AdminDashboard from "../features/admin/pages/AdminDashboard";
 import Students from "../features/admin/pages/Students";
 import Parents from "../features/admin/pages/Parents";
 import Teachers from "../features/admin/pages/Teachers";
 import Staff from "../features/admin/pages/Staff";
+import UnderDevelopment from "../components/UnderDevelopment";
 // import Classes from "../features/admin/pages/Classes";
 // import Subjects from "../../features/admin/pages/Subjects";
 // import Timetable from "../../features/admin/pages/Timetable";
@@ -37,13 +38,48 @@ export default function AdminRoutes() {
         <Route index element={<Navigate to="dashboard" replace />} />
 
         {/* Overview */}
-        <Route path="dashboard" element={<Dashboard />} />
+        <Route path="dashboard" element={<AdminDashboard />} />
 
         {/* People Management */}
         <Route path="students" element={<Students />} />
         <Route path="parents" element={<Parents />} />
         <Route path="teachers" element={<Teachers />} />
         <Route path="staff" element={<Staff />} />
+
+        {/* Academics */}
+        <Route path="classes" element={<UnderDevelopment />} />
+        <Route path="subjects" element={<UnderDevelopment />} />
+        <Route path="timetable" element={<UnderDevelopment />} />
+        <Route path="attendance" element={<UnderDevelopment />} />
+        <Route path="examinations" element={<UnderDevelopment />} />
+        <Route path="results" element={<UnderDevelopment />} />
+        <Route path="homework" element={<UnderDevelopment />} />
+
+        {/* Finance */}
+        <Route path="fee-structures" element={<UnderDevelopment />} />
+        <Route path="student-fees" element={<UnderDevelopment />} />
+        <Route path="payments" element={<UnderDevelopment />} />
+
+        {/* Communication */}
+        <Route path="announcements" element={<UnderDevelopment />} />
+        <Route path="notifications" element={<UnderDevelopment />} />
+        <Route path="events" element={<UnderDevelopment />} />
+
+        {/* Administration */}
+        <Route path="leave-requests" element={<UnderDevelopment />} />
+        <Route path="reports" element={<UnderDevelopment />} />
+        <Route path="audit-logs" element={<UnderDevelopment />} />
+        <Route path="settings" element={<UnderDevelopment />} />
+
+        {/* Other */}
+        <Route path="profile" element={<UnderDevelopment />} />
+        <Route path="help" element={<UnderDevelopment />} />
+
+        {/* <Route path="unauthorized" element={<Unauthorized />} /> */}
+
+        {/* Invalid Principal Route */}
+        <Route path="*" element={<UnderDevelopment />} />
+
 
         {/* Academics */}
         {/* <Route path="classes" element={<Classes />} />
